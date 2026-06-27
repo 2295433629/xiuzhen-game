@@ -757,8 +757,11 @@ var Renderer = {
   // 触摸开始：只记录单指起点
   onMapTouchStart: function(touches) {
     if (touches.length === 1) {
-      this.mapDrag = { startX: touches[0].x, startY: touches[0].y, startScrollX: this.mapScrollX, startScrollY: this.mapScrollY };
-      this.touchStartPos = { x: touches[0].x, y: touches[0].y };
+      // touch 坐标是 CSS 像素，canvas 内部已 scale(dpr)，转为 canvas 坐标
+      var cx = touches[0].x * dpr;
+      var cy = touches[0].y * dpr;
+      this.mapDrag = { startX: cx, startY: cy, startScrollX: this.mapScrollX, startScrollY: this.mapScrollY };
+      this.touchStartPos = { x: cx, y: cy };
       this.mapDragged = false;
     } else {
       this.mapDrag = null; this.touchStartPos = null; this.mapDragged = false;
@@ -768,10 +771,12 @@ var Renderer = {
 
   onMapTouchMove: function(touches) {
     if (touches.length === 1 && this.mapDrag) {
-      this.lastMoveX = touches[0].x;
-      this.lastMoveY = touches[0].y;
-      var dx = touches[0].x - this.mapDrag.startX;
-      var dy = touches[0].y - this.mapDrag.startY;
+      var cx = touches[0].x * dpr;
+      var cy = touches[0].y * dpr;
+      this.lastMoveX = cx;
+      this.lastMoveY = cy;
+      var dx = cx - this.mapDrag.startX;
+      var dy = cy - this.mapDrag.startY;
       if (Math.abs(dx) > 5 || Math.abs(dy) > 5) this.mapDragged = true;
       this.mapScrollX = this.mapDrag.startScrollX - dx;
       this.mapScrollY = this.mapDrag.startScrollY - dy;
@@ -3364,9 +3369,13 @@ Renderer.render = function() {
 };
 
 // 点击检测：检查触摸区域
+// 注意：canvas 内部以 dpr 缩放，touch 事件坐标 (clientX/Y) 是 CSS 像素，需乘以 dpr 转为 canvas 坐标
 Renderer.handleTouch = function(x, y) {
   // 如果刚拖拽完，忽略本次点击
   if (this.mapDragged) { this.mapDragged = false; return null; }
+  // 将 touch 坐标转为 canvas 内部坐标
+  var cx = x * dpr;
+  var cy = y * dpr;
   // 优先处理滑块（卖数量弹窗在最上层）
   if (this._sellQtyMenu) {
     var m = this._sellQtyMenu;
@@ -3374,13 +3383,13 @@ Renderer.handleTouch = function(x, y) {
     var sliderX = boxX + 20, sliderW = boxW - 40;
     var sliderY = (SCREEN_H - 180) / 2 + 68 + 28 + 10; // qtyRowY + ctrlH + 10
     var sliderH = 8;
-    if (x >= sliderX && x <= sliderX + sliderW && y >= sliderY - 8 && y <= sliderY + sliderH + 16) {
-      return 'inv_sell_slider:' + Math.round(x);
+    if (cx >= sliderX && cx <= sliderX + sliderW && cy >= sliderY - 8 && cy <= sliderY + sliderH + 16) {
+      return 'inv_sell_slider:' + Math.round(cx);
     }
   }
   for (var i = 0; i < this.touchAreas.length; i++) {
     var a = this.touchAreas[i];
-    if (x >= a.x && x <= a.x + a.w && y >= a.y && y <= a.y + a.h) {
+    if (cx >= a.x && cx <= a.x + a.w && cy >= a.y && cy <= a.y + a.h) {
       return a.action;
     }
   }

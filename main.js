@@ -117,20 +117,25 @@ function onTouchEnd(e) {
     return;
   }
 
-  // 先检测浮层"前往"按钮(硬编码坐标)
+  // canvas 内部以 dpr 缩放，touch 坐标需乘以 dpr 转为 canvas 坐标
+  var dpr = wx.getSystemInfoSync().pixelRatio || 1;
+  var cx = x * dpr;
+  var cy = y * dpr;
+
+  // 先检测浮层"前往"按钮(硬编码坐标，同样以 dpr 缩放)
   if (Renderer.currentScreen === 'map' && Renderer.selectedCellId) {
     var btnX = (SCREEN_W - 180) / 2 + 8;
     var btnY = 56 + 8 + 72;
     var btnW = 180 - 16;
     var btnH = 26;
-    if (x >= btnX && x <= btnX + btnW && y >= btnY && y <= btnY + btnH) {
+    if (cx >= btnX && cx <= btnX + btnW && cy >= btnY && cy <= btnY + btnH) {
       handleAction('move_to_cell:' + Renderer.selectedCellId);
       return;
     }
   }
 
-  // 然后检测其他按钮区域
-  var action = Renderer.handleTouch(x, y);
+  // 然后检测其他按钮区域（已转为 canvas 坐标）
+  var action = Renderer.handleTouch(cx, cy);
   if (action) {
     handleAction(action);
     return;
