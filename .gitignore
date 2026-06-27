@@ -1,0 +1,64 @@
+# ========== 微信小程序/小游戏 ==========
+# 编译产物（由微信开发者工具从源码生成，勿提交）
+game.js
+game.json
+game.config.json
+project.config.json
+project.private.config.json
+app.js
+app.json
+app.wxss
+pages/
+subpackages/
+workers/
+
+# ========== 微信开发者工具 ==========
+.vscode/
+*.lnp
+package-lock.json
+
+# ========== 临时调试文件 ==========
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+_test_*.txt
+_git_*.txt
+_test_output*.txt
+_check_stats.js
+temp_*.js
+title_bg.png
+
+# ========== 临时补丁/草稿 ==========
+artifacts/
+*.patch
+*.diff.bak
+
+# ========== Node / npm ==========
+node_modules/
+package.json
+npm-debug.log*
+
+# ========== IDE / Editor ==========
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ========== 构建产物 ==========
+dist/
+build/
+*.min.js
+*.min.css
+
+# ========== 敏感信息 ==========
+*.pem
+*.key
+.env
+.env.*

@@ -1,0 +1,6341 @@
+{
+  "meta": {
+    "name": "修真大陆",
+    "totalCells": 320,
+    "version": 1
+  },
+  "cells": {
+    "central_plaza": {
+      "id": "central_plaza",
+      "name": "平原集市",
+      "type": "building",
+      "pos": {
+        "x": 50,
+        "y": 50
+      },
+      "connections": [
+        "central_plain_1",
+        "central_plain_2",
+        "central_plain_3",
+        "central_plain_4"
+      ],
+      "enterable": true,
+      "building": "teleport_hub",
+      "sect": "",
+      "teleport": true
+    },
+    "central_plain_1": {
+      "id": "central_plain_1",
+      "name": "中央平原",
+      "type": "wild",
+      "pos": {
+        "x": 48,
+        "y": 50
+      },
+      "connections": [
+        "central_plaza",
+        "lingmu_gate",
+        "hidden_spring",
+        "central_plain_3",
+        "central_ring_w"
+      ],
+      "enterable": true,
+      "level": 1,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 5
+    },
+    "central_plain_2": {
+      "id": "central_plain_2",
+      "name": "中央岔路",
+      "type": "wild",
+      "pos": {
+        "x": 52,
+        "y": 50
+      },
+      "connections": [
+        "central_plaza",
+        "wandu_gate",
+        "central_plain_4",
+        "central_ring_e"
+      ],
+      "enterable": true,
+      "level": 1,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 5
+    },
+    "central_plain_3": {
+      "id": "central_plain_3",
+      "name": "平原小径",
+      "type": "wild",
+      "pos": {
+        "x": 50,
+        "y": 48
+      },
+      "connections": [
+        "central_plaza",
+        "aoyun_gate",
+        "wanjian_gate",
+        "bingji_gate",
+        "central_plain_1",
+        "central_ring_n"
+      ],
+      "enterable": true,
+      "level": 1,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 5
+    },
+    "central_plain_4": {
+      "id": "central_plain_4",
+      "name": "平原南道",
+      "type": "wild",
+      "pos": {
+        "x": 50,
+        "y": 52
+      },
+      "connections": [
+        "central_plaza",
+        "huolian_gate",
+        "central_plain_2",
+        "central_ring_s"
+      ],
+      "enterable": true,
+      "level": 1,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 5
+    },
+    "aoyun_gate": {
+      "id": "aoyun_gate",
+      "name": "青云宗·山门",
+      "type": "building",
+      "pos": {
+        "x": 62,
+        "y": 38
+      },
+      "connections": [
+        "aoyun_plaza",
+        "aoyun_task",
+        "aoyun_forge",
+        "aoyun_alchemy",
+        "aoyun_arena",
+        "aoyun_storage",
+        "aoyun_garden",
+        "aoyun_cloud_ruins",
+        "aoyun_thunder",
+        "central_plain_3",
+        "cloud_steps",
+        "cloud_valley"
+      ],
+      "enterable": true,
+      "building": "sect_gate",
+      "sect": "aoyun",
+      "teleport": true
+    },
+    "aoyun_plaza": {
+      "id": "aoyun_plaza",
+      "name": "青云宗·广场",
+      "type": "building",
+      "pos": {
+        "x": 62,
+        "y": 36
+      },
+      "connections": [
+        "aoyun_gate",
+        "aoyun_task",
+        "aoyun_forge",
+        "aoyun_alchemy",
+        "aoyun_arena",
+        "aoyun_storage",
+        "aoyun_garden",
+        "aoyun_cloud_ruins",
+        "aoyun_thunder"
+      ],
+      "enterable": true,
+      "building": "plaza",
+      "sect": "aoyun"
+    },
+    "aoyun_task": {
+      "id": "aoyun_task",
+      "name": "青云宗·任务堂",
+      "type": "building",
+      "pos": {
+        "x": 64,
+        "y": 36
+      },
+      "connections": [
+        "aoyun_gate",
+        "aoyun_plaza",
+        "aoyun_forge",
+        "aoyun_alchemy",
+        "aoyun_arena",
+        "aoyun_storage",
+        "aoyun_garden",
+        "aoyun_cloud_ruins",
+        "aoyun_thunder"
+      ],
+      "enterable": true,
+      "building": "task_hall",
+      "sect": "aoyun"
+    },
+    "aoyun_forge": {
+      "id": "aoyun_forge",
+      "name": "青云宗·炼器室",
+      "type": "building",
+      "pos": {
+        "x": 62,
+        "y": 34
+      },
+      "connections": [
+        "aoyun_gate",
+        "aoyun_plaza",
+        "aoyun_task",
+        "aoyun_alchemy",
+        "aoyun_arena",
+        "aoyun_storage",
+        "aoyun_garden",
+        "aoyun_cloud_ruins",
+        "aoyun_thunder"
+      ],
+      "enterable": true,
+      "building": "forge",
+      "sect": "aoyun"
+    },
+    "aoyun_alchemy": {
+      "id": "aoyun_alchemy",
+      "name": "青云宗·炼丹房",
+      "type": "building",
+      "pos": {
+        "x": 64,
+        "y": 34
+      },
+      "connections": [
+        "aoyun_gate",
+        "aoyun_plaza",
+        "aoyun_task",
+        "aoyun_forge",
+        "aoyun_arena",
+        "aoyun_storage",
+        "aoyun_garden",
+        "aoyun_cloud_ruins",
+        "aoyun_thunder"
+      ],
+      "enterable": true,
+      "building": "alchemy",
+      "sect": "aoyun"
+    },
+    "aoyun_arena": {
+      "id": "aoyun_arena",
+      "name": "青云宗·演武堂",
+      "type": "building",
+      "pos": {
+        "x": 60,
+        "y": 36
+      },
+      "connections": [
+        "aoyun_gate",
+        "aoyun_plaza",
+        "aoyun_task",
+        "aoyun_forge",
+        "aoyun_alchemy",
+        "aoyun_storage",
+        "aoyun_garden",
+        "aoyun_cloud_ruins",
+        "aoyun_thunder"
+      ],
+      "enterable": true,
+      "building": "arena",
+      "sect": "aoyun"
+    },
+    "aoyun_storage": {
+      "id": "aoyun_storage",
+      "name": "青云宗·仓库",
+      "type": "building",
+      "pos": {
+        "x": 60,
+        "y": 34
+      },
+      "connections": [
+        "aoyun_gate",
+        "aoyun_plaza",
+        "aoyun_task",
+        "aoyun_forge",
+        "aoyun_alchemy",
+        "aoyun_arena",
+        "aoyun_garden",
+        "aoyun_cloud_ruins",
+        "aoyun_thunder"
+      ],
+      "enterable": true,
+      "building": "storage",
+      "sect": "aoyun"
+    },
+    "aoyun_garden": {
+      "id": "aoyun_garden",
+      "name": "青云宗·药田",
+      "type": "building",
+      "pos": {
+        "x": 64,
+        "y": 38
+      },
+      "connections": [
+        "aoyun_gate",
+        "aoyun_plaza",
+        "aoyun_task",
+        "aoyun_forge",
+        "aoyun_alchemy",
+        "aoyun_arena",
+        "aoyun_storage",
+        "aoyun_cloud_ruins",
+        "aoyun_thunder"
+      ],
+      "enterable": true,
+      "building": "garden",
+      "sect": "aoyun"
+    },
+    "aoyun_cloud_ruins": {
+      "id": "aoyun_cloud_ruins",
+      "name": "青云宗·云端废墟",
+      "type": "building",
+      "pos": {
+        "x": 66,
+        "y": 36
+      },
+      "connections": [
+        "aoyun_gate",
+        "aoyun_plaza",
+        "aoyun_task",
+        "aoyun_forge",
+        "aoyun_alchemy",
+        "aoyun_arena",
+        "aoyun_storage",
+        "aoyun_garden",
+        "aoyun_thunder"
+      ],
+      "enterable": true,
+      "building": "special_cultivate",
+      "sect": "aoyun"
+    },
+    "aoyun_thunder": {
+      "id": "aoyun_thunder",
+      "name": "青云宗·雷霆崖",
+      "type": "building",
+      "pos": {
+        "x": 66,
+        "y": 34
+      },
+      "connections": [
+        "aoyun_gate",
+        "aoyun_plaza",
+        "aoyun_task",
+        "aoyun_forge",
+        "aoyun_alchemy",
+        "aoyun_arena",
+        "aoyun_storage",
+        "aoyun_garden",
+        "aoyun_cloud_ruins"
+      ],
+      "enterable": true,
+      "building": "special_tribulation",
+      "sect": "aoyun"
+    },
+    "cloud_steps": {
+      "id": "cloud_steps",
+      "name": "云阶",
+      "type": "wild",
+      "pos": {
+        "x": 62,
+        "y": 40
+      },
+      "connections": [
+        "aoyun_gate",
+        "cloud_platform",
+        "cloud_ridge",
+        "misty_trail",
+        "e_forest_1",
+        "aoyun_outer_1",
+        "extra_3"
+      ],
+      "enterable": true,
+      "level": 1,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv1",
+      "refreshMinutes": 5
+    },
+    "cloud_platform": {
+      "id": "cloud_platform",
+      "name": "云海平台",
+      "type": "wild",
+      "pos": {
+        "x": 60,
+        "y": 42
+      },
+      "connections": [
+        "cloud_steps",
+        "sky_ladder",
+        "cloud_ruins_wild"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv2",
+      "refreshMinutes": 5
+    },
+    "cloud_ridge": {
+      "id": "cloud_ridge",
+      "name": "云岭小径",
+      "type": "wild",
+      "pos": {
+        "x": 64,
+        "y": 42
+      },
+      "connections": [
+        "cloud_steps",
+        "cloud_deep",
+        "misty_trail",
+        "e_forest_2",
+        "extra_8"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv2",
+      "refreshMinutes": 5
+    },
+    "sky_ladder": {
+      "id": "sky_ladder",
+      "name": "天梯",
+      "type": "wild",
+      "pos": {
+        "x": 60,
+        "y": 44
+      },
+      "connections": [
+        "cloud_platform",
+        "thunder_cliff"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv3",
+      "refreshMinutes": 10
+    },
+    "cloud_deep": {
+      "id": "cloud_deep",
+      "name": "云海深处",
+      "type": "wild",
+      "pos": {
+        "x": 64,
+        "y": 44
+      },
+      "connections": [
+        "cloud_ridge",
+        "lightning_lake"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv3",
+      "refreshMinutes": 10
+    },
+    "cloud_ruins_wild": {
+      "id": "cloud_ruins_wild",
+      "name": "云端废墟外围",
+      "type": "wild",
+      "pos": {
+        "x": 58,
+        "y": 44
+      },
+      "connections": [
+        "cloud_platform",
+        "thunder_peak"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv4",
+      "refreshMinutes": 10
+    },
+    "thunder_cliff": {
+      "id": "thunder_cliff",
+      "name": "雷霆崖外围",
+      "type": "wild",
+      "pos": {
+        "x": 62,
+        "y": 46
+      },
+      "connections": [
+        "sky_ladder",
+        "sky_realm",
+        "cloud_peak"
+      ],
+      "enterable": true,
+      "level": 5,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv5",
+      "refreshMinutes": 20
+    },
+    "thunder_peak": {
+      "id": "thunder_peak",
+      "name": "雷霆巅峰",
+      "type": "wild",
+      "pos": {
+        "x": 58,
+        "y": 46
+      },
+      "connections": [
+        "cloud_ruins_wild",
+        "sky_realm"
+      ],
+      "enterable": true,
+      "level": 6,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv6",
+      "refreshMinutes": 20
+    },
+    "lightning_lake": {
+      "id": "lightning_lake",
+      "name": "雷鸣湖",
+      "type": "wild",
+      "pos": {
+        "x": 66,
+        "y": 46
+      },
+      "connections": [
+        "cloud_deep",
+        "ascension_relic",
+        "hidden_cave",
+        "cross_ne_3"
+      ],
+      "enterable": true,
+      "level": 5,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv5",
+      "refreshMinutes": 20
+    },
+    "wind_canyon": {
+      "id": "wind_canyon",
+      "name": "风裂谷",
+      "type": "wild",
+      "pos": {
+        "x": 66,
+        "y": 44
+      },
+      "connections": [
+        "misty_trail"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv4",
+      "refreshMinutes": 10
+    },
+    "sky_realm": {
+      "id": "sky_realm",
+      "name": "天劫台",
+      "type": "wild",
+      "pos": {
+        "x": 60,
+        "y": 48
+      },
+      "connections": [
+        "thunder_cliff",
+        "thunder_peak"
+      ],
+      "enterable": true,
+      "level": 8,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv8",
+      "refreshMinutes": 30,
+      "boss": true
+    },
+    "ascension_relic": {
+      "id": "ascension_relic",
+      "name": "飞升遗迹",
+      "type": "wild",
+      "pos": {
+        "x": 64,
+        "y": 48
+      },
+      "connections": [
+        "lightning_lake"
+      ],
+      "enterable": true,
+      "level": 7,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv7",
+      "refreshMinutes": 30,
+      "secret": true
+    },
+    "cloud_peak": {
+      "id": "cloud_peak",
+      "name": "云顶天宫",
+      "type": "wild",
+      "pos": {
+        "x": 58,
+        "y": 48
+      },
+      "connections": [
+        "thunder_cliff"
+      ],
+      "enterable": true,
+      "level": 7,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv7",
+      "refreshMinutes": 30
+    },
+    "misty_trail": {
+      "id": "misty_trail",
+      "name": "迷雾小径",
+      "type": "wild",
+      "pos": {
+        "x": 66,
+        "y": 42
+      },
+      "connections": [
+        "cloud_ridge",
+        "wind_canyon",
+        "cloud_steps"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv3",
+      "refreshMinutes": 10
+    },
+    "wanjian_gate": {
+      "id": "wanjian_gate",
+      "name": "万剑宗·山门",
+      "type": "building",
+      "pos": {
+        "x": 38,
+        "y": 38
+      },
+      "connections": [
+        "wanjian_plaza",
+        "wanjian_task",
+        "wanjian_forge",
+        "wanjian_alchemy",
+        "wanjian_arena",
+        "wanjian_storage",
+        "wanjian_garden",
+        "wanjian_sword_tomb",
+        "wanjian_trial_stone",
+        "central_plain_3",
+        "sword_cliff_path",
+        "arena_ground",
+        "sword_bamboo",
+        "north_ridge_1"
+      ],
+      "enterable": true,
+      "building": "sect_gate",
+      "sect": "wanjian",
+      "teleport": true
+    },
+    "wanjian_plaza": {
+      "id": "wanjian_plaza",
+      "name": "万剑宗·广场",
+      "type": "building",
+      "pos": {
+        "x": 38,
+        "y": 36
+      },
+      "connections": [
+        "wanjian_gate",
+        "wanjian_task",
+        "wanjian_forge",
+        "wanjian_alchemy",
+        "wanjian_arena",
+        "wanjian_storage",
+        "wanjian_garden",
+        "wanjian_sword_tomb",
+        "wanjian_trial_stone"
+      ],
+      "enterable": true,
+      "building": "plaza",
+      "sect": "wanjian"
+    },
+    "wanjian_task": {
+      "id": "wanjian_task",
+      "name": "万剑宗·任务堂",
+      "type": "building",
+      "pos": {
+        "x": 40,
+        "y": 36
+      },
+      "connections": [
+        "wanjian_gate",
+        "wanjian_plaza",
+        "wanjian_forge",
+        "wanjian_alchemy",
+        "wanjian_arena",
+        "wanjian_storage",
+        "wanjian_garden",
+        "wanjian_sword_tomb",
+        "wanjian_trial_stone"
+      ],
+      "enterable": true,
+      "building": "task_hall",
+      "sect": "wanjian"
+    },
+    "wanjian_forge": {
+      "id": "wanjian_forge",
+      "name": "万剑宗·炼器室",
+      "type": "building",
+      "pos": {
+        "x": 38,
+        "y": 34
+      },
+      "connections": [
+        "wanjian_gate",
+        "wanjian_plaza",
+        "wanjian_task",
+        "wanjian_alchemy",
+        "wanjian_arena",
+        "wanjian_storage",
+        "wanjian_garden",
+        "wanjian_sword_tomb",
+        "wanjian_trial_stone"
+      ],
+      "enterable": true,
+      "building": "forge",
+      "sect": "wanjian"
+    },
+    "wanjian_alchemy": {
+      "id": "wanjian_alchemy",
+      "name": "万剑宗·炼丹房",
+      "type": "building",
+      "pos": {
+        "x": 40,
+        "y": 34
+      },
+      "connections": [
+        "wanjian_gate",
+        "wanjian_plaza",
+        "wanjian_task",
+        "wanjian_forge",
+        "wanjian_arena",
+        "wanjian_storage",
+        "wanjian_garden",
+        "wanjian_sword_tomb",
+        "wanjian_trial_stone"
+      ],
+      "enterable": true,
+      "building": "alchemy",
+      "sect": "wanjian"
+    },
+    "wanjian_arena": {
+      "id": "wanjian_arena",
+      "name": "万剑宗·演武堂",
+      "type": "building",
+      "pos": {
+        "x": 36,
+        "y": 36
+      },
+      "connections": [
+        "wanjian_gate",
+        "wanjian_plaza",
+        "wanjian_task",
+        "wanjian_forge",
+        "wanjian_alchemy",
+        "wanjian_storage",
+        "wanjian_garden",
+        "wanjian_sword_tomb",
+        "wanjian_trial_stone"
+      ],
+      "enterable": true,
+      "building": "arena",
+      "sect": "wanjian"
+    },
+    "wanjian_storage": {
+      "id": "wanjian_storage",
+      "name": "万剑宗·仓库",
+      "type": "building",
+      "pos": {
+        "x": 36,
+        "y": 34
+      },
+      "connections": [
+        "wanjian_gate",
+        "wanjian_plaza",
+        "wanjian_task",
+        "wanjian_forge",
+        "wanjian_alchemy",
+        "wanjian_arena",
+        "wanjian_garden",
+        "wanjian_sword_tomb",
+        "wanjian_trial_stone"
+      ],
+      "enterable": true,
+      "building": "storage",
+      "sect": "wanjian"
+    },
+    "wanjian_garden": {
+      "id": "wanjian_garden",
+      "name": "万剑宗·药田",
+      "type": "building",
+      "pos": {
+        "x": 40,
+        "y": 38
+      },
+      "connections": [
+        "wanjian_gate",
+        "wanjian_plaza",
+        "wanjian_task",
+        "wanjian_forge",
+        "wanjian_alchemy",
+        "wanjian_arena",
+        "wanjian_storage",
+        "wanjian_sword_tomb",
+        "wanjian_trial_stone"
+      ],
+      "enterable": true,
+      "building": "garden",
+      "sect": "wanjian"
+    },
+    "wanjian_sword_tomb": {
+      "id": "wanjian_sword_tomb",
+      "name": "万剑宗·剑冢",
+      "type": "building",
+      "pos": {
+        "x": 34,
+        "y": 36
+      },
+      "connections": [
+        "wanjian_gate",
+        "wanjian_plaza",
+        "wanjian_task",
+        "wanjian_forge",
+        "wanjian_alchemy",
+        "wanjian_arena",
+        "wanjian_storage",
+        "wanjian_garden",
+        "wanjian_trial_stone"
+      ],
+      "enterable": true,
+      "building": "special_enlighten",
+      "sect": "wanjian"
+    },
+    "wanjian_trial_stone": {
+      "id": "wanjian_trial_stone",
+      "name": "万剑宗·试剑石",
+      "type": "building",
+      "pos": {
+        "x": 34,
+        "y": 34
+      },
+      "connections": [
+        "wanjian_gate",
+        "wanjian_plaza",
+        "wanjian_task",
+        "wanjian_forge",
+        "wanjian_alchemy",
+        "wanjian_arena",
+        "wanjian_storage",
+        "wanjian_garden",
+        "wanjian_sword_tomb"
+      ],
+      "enterable": true,
+      "building": "special_trial",
+      "sect": "wanjian"
+    },
+    "sword_cliff_path": {
+      "id": "sword_cliff_path",
+      "name": "剑崖栈道",
+      "type": "wild",
+      "pos": {
+        "x": 38,
+        "y": 40
+      },
+      "connections": [
+        "wanjian_gate",
+        "sword_tomb_outer",
+        "west_ruins",
+        "wanjian_outer_1"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "metal",
+      "spawnTable": "metal_lv2",
+      "refreshMinutes": 5
+    },
+    "arena_ground": {
+      "id": "arena_ground",
+      "name": "演武坪",
+      "type": "wild",
+      "pos": {
+        "x": 36,
+        "y": 40
+      },
+      "connections": [
+        "wanjian_gate",
+        "trial_stone_wild"
+      ],
+      "enterable": true,
+      "level": 1,
+      "biome": "metal",
+      "spawnTable": "metal_lv1",
+      "refreshMinutes": 5
+    },
+    "trial_stone_wild": {
+      "id": "trial_stone_wild",
+      "name": "试剑石外围",
+      "type": "wild",
+      "pos": {
+        "x": 34,
+        "y": 40
+      },
+      "connections": [
+        "arena_ground",
+        "nw_ore_field"
+      ],
+      "enterable": true,
+      "level": 1,
+      "biome": "metal",
+      "spawnTable": "metal_lv1",
+      "refreshMinutes": 5
+    },
+    "sword_bamboo": {
+      "id": "sword_bamboo",
+      "name": "剑竹林",
+      "type": "wild",
+      "pos": {
+        "x": 40,
+        "y": 40
+      },
+      "connections": [
+        "wanjian_gate",
+        "flying_falls",
+        "iron_mine"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "metal",
+      "spawnTable": "metal_lv2",
+      "refreshMinutes": 5
+    },
+    "sword_tomb_outer": {
+      "id": "sword_tomb_outer",
+      "name": "剑冢外围",
+      "type": "wild",
+      "pos": {
+        "x": 36,
+        "y": 42
+      },
+      "connections": [
+        "sword_cliff_path",
+        "sword_tomb_deep",
+        "wanjian_outer_2"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "metal",
+      "spawnTable": "metal_lv3",
+      "refreshMinutes": 10
+    },
+    "flying_falls": {
+      "id": "flying_falls",
+      "name": "飞瀑潭",
+      "type": "wild",
+      "pos": {
+        "x": 40,
+        "y": 42
+      },
+      "connections": [
+        "sword_bamboo",
+        "iron_mine",
+        "cliff_edge"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "metal",
+      "spawnTable": "metal_lv4",
+      "refreshMinutes": 10
+    },
+    "sword_tomb_deep": {
+      "id": "sword_tomb_deep",
+      "name": "剑冢深处",
+      "type": "wild",
+      "pos": {
+        "x": 34,
+        "y": 44
+      },
+      "connections": [
+        "sword_tomb_outer",
+        "ancient_sword_realm",
+        "hidden_sword_grave"
+      ],
+      "enterable": true,
+      "level": 5,
+      "biome": "metal",
+      "spawnTable": "metal_lv5",
+      "refreshMinutes": 20
+    },
+    "ancient_sword_realm": {
+      "id": "ancient_sword_realm",
+      "name": "古剑秘境",
+      "type": "wild",
+      "pos": {
+        "x": 32,
+        "y": 46
+      },
+      "connections": [
+        "sword_tomb_deep",
+        "heaven_sword_peak"
+      ],
+      "enterable": true,
+      "level": 7,
+      "biome": "metal",
+      "spawnTable": "metal_lv7",
+      "refreshMinutes": 30,
+      "secret": true
+    },
+    "sword Abyss": {
+      "id": "sword Abyss",
+      "name": "剑渊",
+      "type": "wild",
+      "pos": {
+        "x": 38,
+        "y": 44
+      },
+      "connections": [],
+      "enterable": true,
+      "level": 6,
+      "biome": "metal",
+      "spawnTable": "metal_lv6",
+      "refreshMinutes": 20
+    },
+    "metal_vein": {
+      "id": "metal_vein",
+      "name": "玄铁矿脉",
+      "type": "wild",
+      "pos": {
+        "x": 36,
+        "y": 46
+      },
+      "connections": [
+        "iron_mine",
+        "sword_spirit_lake",
+        "cross_nw_3"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "metal",
+      "spawnTable": "metal_lv4",
+      "refreshMinutes": 10
+    },
+    "iron_mine": {
+      "id": "iron_mine",
+      "name": "铁矿山",
+      "type": "wild",
+      "pos": {
+        "x": 42,
+        "y": 42
+      },
+      "connections": [
+        "flying_falls",
+        "metal_vein",
+        "sword_bamboo"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "metal",
+      "spawnTable": "metal_lv3",
+      "refreshMinutes": 10
+    },
+    "cliff_edge": {
+      "id": "cliff_edge",
+      "name": "断崖边",
+      "type": "wild",
+      "pos": {
+        "x": 42,
+        "y": 44
+      },
+      "connections": [
+        "flying_falls",
+        "sword_spirit_lake"
+      ],
+      "enterable": true,
+      "level": 5,
+      "biome": "metal",
+      "spawnTable": "metal_lv5",
+      "refreshMinutes": 20
+    },
+    "sword_spirit_lake": {
+      "id": "sword_spirit_lake",
+      "name": "剑灵湖",
+      "type": "wild",
+      "pos": {
+        "x": 40,
+        "y": 46
+      },
+      "connections": [
+        "metal_vein",
+        "cliff_edge",
+        "heaven_sword_peak"
+      ],
+      "enterable": true,
+      "level": 6,
+      "biome": "metal",
+      "spawnTable": "metal_lv6",
+      "refreshMinutes": 20
+    },
+    "heaven_sword_peak": {
+      "id": "heaven_sword_peak",
+      "name": "天剑峰",
+      "type": "wild",
+      "pos": {
+        "x": 34,
+        "y": 48
+      },
+      "connections": [
+        "ancient_sword_realm",
+        "sword_spirit_lake"
+      ],
+      "enterable": true,
+      "level": 8,
+      "biome": "metal",
+      "spawnTable": "metal_lv8",
+      "refreshMinutes": 30,
+      "boss": true
+    },
+    "lingmu_gate": {
+      "id": "lingmu_gate",
+      "name": "灵木宗·山门",
+      "type": "building",
+      "pos": {
+        "x": 38,
+        "y": 62
+      },
+      "connections": [
+        "lingmu_plaza",
+        "lingmu_task",
+        "lingmu_forge",
+        "lingmu_alchemy",
+        "lingmu_arena",
+        "lingmu_storage",
+        "lingmu_garden",
+        "lingmu_ancient_tree",
+        "lingmu_tree_heart",
+        "central_plain_1",
+        "bamboo_trail",
+        "west_path_4"
+      ],
+      "enterable": true,
+      "building": "sect_gate",
+      "sect": "lingmu",
+      "teleport": true
+    },
+    "lingmu_plaza": {
+      "id": "lingmu_plaza",
+      "name": "灵木宗·广场",
+      "type": "building",
+      "pos": {
+        "x": 38,
+        "y": 60
+      },
+      "connections": [
+        "lingmu_gate",
+        "lingmu_task",
+        "lingmu_forge",
+        "lingmu_alchemy",
+        "lingmu_arena",
+        "lingmu_storage",
+        "lingmu_garden",
+        "lingmu_ancient_tree",
+        "lingmu_tree_heart"
+      ],
+      "enterable": true,
+      "building": "plaza",
+      "sect": "lingmu"
+    },
+    "lingmu_task": {
+      "id": "lingmu_task",
+      "name": "灵木宗·任务堂",
+      "type": "building",
+      "pos": {
+        "x": 40,
+        "y": 60
+      },
+      "connections": [
+        "lingmu_gate",
+        "lingmu_plaza",
+        "lingmu_forge",
+        "lingmu_alchemy",
+        "lingmu_arena",
+        "lingmu_storage",
+        "lingmu_garden",
+        "lingmu_ancient_tree",
+        "lingmu_tree_heart"
+      ],
+      "enterable": true,
+      "building": "task_hall",
+      "sect": "lingmu"
+    },
+    "lingmu_forge": {
+      "id": "lingmu_forge",
+      "name": "灵木宗·炼器室",
+      "type": "building",
+      "pos": {
+        "x": 38,
+        "y": 58
+      },
+      "connections": [
+        "lingmu_gate",
+        "lingmu_plaza",
+        "lingmu_task",
+        "lingmu_alchemy",
+        "lingmu_arena",
+        "lingmu_storage",
+        "lingmu_garden",
+        "lingmu_ancient_tree",
+        "lingmu_tree_heart"
+      ],
+      "enterable": true,
+      "building": "forge",
+      "sect": "lingmu"
+    },
+    "lingmu_alchemy": {
+      "id": "lingmu_alchemy",
+      "name": "灵木宗·炼丹房",
+      "type": "building",
+      "pos": {
+        "x": 40,
+        "y": 58
+      },
+      "connections": [
+        "lingmu_gate",
+        "lingmu_plaza",
+        "lingmu_task",
+        "lingmu_forge",
+        "lingmu_arena",
+        "lingmu_storage",
+        "lingmu_garden",
+        "lingmu_ancient_tree",
+        "lingmu_tree_heart"
+      ],
+      "enterable": true,
+      "building": "alchemy",
+      "sect": "lingmu"
+    },
+    "lingmu_arena": {
+      "id": "lingmu_arena",
+      "name": "灵木宗·演武堂",
+      "type": "building",
+      "pos": {
+        "x": 36,
+        "y": 60
+      },
+      "connections": [
+        "lingmu_gate",
+        "lingmu_plaza",
+        "lingmu_task",
+        "lingmu_forge",
+        "lingmu_alchemy",
+        "lingmu_storage",
+        "lingmu_garden",
+        "lingmu_ancient_tree",
+        "lingmu_tree_heart"
+      ],
+      "enterable": true,
+      "building": "arena",
+      "sect": "lingmu"
+    },
+    "lingmu_storage": {
+      "id": "lingmu_storage",
+      "name": "灵木宗·仓库",
+      "type": "building",
+      "pos": {
+        "x": 36,
+        "y": 58
+      },
+      "connections": [
+        "lingmu_gate",
+        "lingmu_plaza",
+        "lingmu_task",
+        "lingmu_forge",
+        "lingmu_alchemy",
+        "lingmu_arena",
+        "lingmu_garden",
+        "lingmu_ancient_tree",
+        "lingmu_tree_heart"
+      ],
+      "enterable": true,
+      "building": "storage",
+      "sect": "lingmu"
+    },
+    "lingmu_garden": {
+      "id": "lingmu_garden",
+      "name": "灵木宗·药田",
+      "type": "building",
+      "pos": {
+        "x": 40,
+        "y": 62
+      },
+      "connections": [
+        "lingmu_gate",
+        "lingmu_plaza",
+        "lingmu_task",
+        "lingmu_forge",
+        "lingmu_alchemy",
+        "lingmu_arena",
+        "lingmu_storage",
+        "lingmu_ancient_tree",
+        "lingmu_tree_heart"
+      ],
+      "enterable": true,
+      "building": "garden",
+      "sect": "lingmu"
+    },
+    "lingmu_ancient_tree": {
+      "id": "lingmu_ancient_tree",
+      "name": "灵木宗·古树洞",
+      "type": "building",
+      "pos": {
+        "x": 34,
+        "y": 60
+      },
+      "connections": [
+        "lingmu_gate",
+        "lingmu_plaza",
+        "lingmu_task",
+        "lingmu_forge",
+        "lingmu_alchemy",
+        "lingmu_arena",
+        "lingmu_storage",
+        "lingmu_garden",
+        "lingmu_tree_heart"
+      ],
+      "enterable": true,
+      "building": "special_cultivate",
+      "sect": "lingmu"
+    },
+    "lingmu_tree_heart": {
+      "id": "lingmu_tree_heart",
+      "name": "灵木宗·千年树心",
+      "type": "building",
+      "pos": {
+        "x": 34,
+        "y": 58
+      },
+      "connections": [
+        "lingmu_gate",
+        "lingmu_plaza",
+        "lingmu_task",
+        "lingmu_forge",
+        "lingmu_alchemy",
+        "lingmu_arena",
+        "lingmu_storage",
+        "lingmu_garden",
+        "lingmu_ancient_tree"
+      ],
+      "enterable": true,
+      "building": "special_secret",
+      "sect": "lingmu"
+    },
+    "bamboo_trail": {
+      "id": "bamboo_trail",
+      "name": "竹林小径",
+      "type": "wild",
+      "pos": {
+        "x": 38,
+        "y": 64
+      },
+      "connections": [
+        "lingmu_gate",
+        "forest_outer",
+        "forest_mid",
+        "spirit_herb_field",
+        "lingmu_outer_1"
+      ],
+      "enterable": true,
+      "level": 1,
+      "biome": "forest",
+      "spawnTable": "forest_lv1",
+      "refreshMinutes": 5
+    },
+    "forest_outer": {
+      "id": "forest_outer",
+      "name": "密林外围",
+      "type": "wild",
+      "pos": {
+        "x": 36,
+        "y": 64
+      },
+      "connections": [
+        "bamboo_trail",
+        "hidden_valley",
+        "ancient_tree_cave",
+        "south_stream",
+        "cross_sw_3"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "forest",
+      "spawnTable": "forest_lv2",
+      "refreshMinutes": 5
+    },
+    "forest_mid": {
+      "id": "forest_mid",
+      "name": "密林中域",
+      "type": "wild",
+      "pos": {
+        "x": 38,
+        "y": 66
+      },
+      "connections": [
+        "bamboo_trail",
+        "spirit_herb_field"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "forest",
+      "spawnTable": "forest_lv3",
+      "refreshMinutes": 10
+    },
+    "ancient_tree_cave": {
+      "id": "ancient_tree_cave",
+      "name": "古树洞外围",
+      "type": "wild",
+      "pos": {
+        "x": 34,
+        "y": 66
+      },
+      "connections": [
+        "forest_outer",
+        "forest_deep"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "forest",
+      "spawnTable": "forest_lv4",
+      "refreshMinutes": 10
+    },
+    "forest_deep": {
+      "id": "forest_deep",
+      "name": "密林深处",
+      "type": "wild",
+      "pos": {
+        "x": 36,
+        "y": 68
+      },
+      "connections": [
+        "ancient_tree_cave",
+        "moonlight_grove",
+        "thousand_year_heart",
+        "hidden_tree_hollow"
+      ],
+      "enterable": true,
+      "level": 5,
+      "biome": "forest",
+      "spawnTable": "forest_lv5",
+      "refreshMinutes": 20
+    },
+    "thousand_year_heart": {
+      "id": "thousand_year_heart",
+      "name": "千年树心",
+      "type": "wild",
+      "pos": {
+        "x": 32,
+        "y": 68
+      },
+      "connections": [
+        "hidden_valley",
+        "forest_deep",
+        "tree_realm"
+      ],
+      "enterable": true,
+      "level": 7,
+      "biome": "forest",
+      "spawnTable": "forest_lv7",
+      "refreshMinutes": 30,
+      "secret": true
+    },
+    "tree_realm": {
+      "id": "tree_realm",
+      "name": "树心秘境",
+      "type": "wild",
+      "pos": {
+        "x": 34,
+        "y": 70
+      },
+      "connections": [
+        "thousand_year_heart",
+        "ancient_ruins_forest",
+        "spirit_tree_peak"
+      ],
+      "enterable": true,
+      "level": 8,
+      "biome": "forest",
+      "spawnTable": "forest_lv8",
+      "refreshMinutes": 30,
+      "boss": true
+    },
+    "spirit_herb_field": {
+      "id": "spirit_herb_field",
+      "name": "灵药谷",
+      "type": "wild",
+      "pos": {
+        "x": 40,
+        "y": 66
+      },
+      "connections": [
+        "forest_mid",
+        "vine_forest",
+        "bamboo_trail"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "forest",
+      "spawnTable": "forest_lv3",
+      "refreshMinutes": 10
+    },
+    "vine_forest": {
+      "id": "vine_forest",
+      "name": "藤蔓森林",
+      "type": "wild",
+      "pos": {
+        "x": 42,
+        "y": 66
+      },
+      "connections": [
+        "spirit_herb_field",
+        "fairy_meadow",
+        "lingmu_outer_2"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "forest",
+      "spawnTable": "forest_lv4",
+      "refreshMinutes": 10
+    },
+    "moonlight_grove": {
+      "id": "moonlight_grove",
+      "name": "月光林",
+      "type": "wild",
+      "pos": {
+        "x": 40,
+        "y": 68
+      },
+      "connections": [
+        "forest_deep",
+        "ancient_ruins_forest"
+      ],
+      "enterable": true,
+      "level": 5,
+      "biome": "forest",
+      "spawnTable": "forest_lv5",
+      "refreshMinutes": 20
+    },
+    "fairy_meadow": {
+      "id": "fairy_meadow",
+      "name": "仙灵草地",
+      "type": "wild",
+      "pos": {
+        "x": 42,
+        "y": 68
+      },
+      "connections": [
+        "vine_forest",
+        "spirit_tree_peak"
+      ],
+      "enterable": true,
+      "level": 6,
+      "biome": "forest",
+      "spawnTable": "forest_lv6",
+      "refreshMinutes": 20
+    },
+    "ancient_ruins_forest": {
+      "id": "ancient_ruins_forest",
+      "name": "林中遗迹",
+      "type": "wild",
+      "pos": {
+        "x": 38,
+        "y": 70
+      },
+      "connections": [
+        "moonlight_grove",
+        "tree_realm"
+      ],
+      "enterable": true,
+      "level": 6,
+      "biome": "forest",
+      "spawnTable": "forest_lv6",
+      "refreshMinutes": 20
+    },
+    "spirit_tree_peak": {
+      "id": "spirit_tree_peak",
+      "name": "灵木之巅",
+      "type": "wild",
+      "pos": {
+        "x": 42,
+        "y": 70
+      },
+      "connections": [
+        "fairy_meadow",
+        "tree_realm"
+      ],
+      "enterable": true,
+      "level": 7,
+      "biome": "forest",
+      "spawnTable": "forest_lv7",
+      "refreshMinutes": 30
+    },
+    "hidden_valley": {
+      "id": "hidden_valley",
+      "name": "幽谷",
+      "type": "wild",
+      "pos": {
+        "x": 32,
+        "y": 66
+      },
+      "connections": [
+        "forest_outer",
+        "thousand_year_heart"
+      ],
+      "enterable": true,
+      "level": 5,
+      "biome": "forest",
+      "spawnTable": "forest_lv5",
+      "refreshMinutes": 20
+    },
+    "huolian_gate": {
+      "id": "huolian_gate",
+      "name": "火炼宗·山门",
+      "type": "building",
+      "pos": {
+        "x": 50,
+        "y": 62
+      },
+      "connections": [
+        "huolian_plaza",
+        "huolian_task",
+        "huolian_forge",
+        "huolian_alchemy",
+        "huolian_arena",
+        "huolian_storage",
+        "huolian_garden",
+        "huolian_fire_room",
+        "huolian_furnace",
+        "central_plain_4",
+        "scorching_waste",
+        "south_path_3"
+      ],
+      "enterable": true,
+      "building": "sect_gate",
+      "sect": "huolian",
+      "teleport": true
+    },
+    "huolian_plaza": {
+      "id": "huolian_plaza",
+      "name": "火炼宗·广场",
+      "type": "building",
+      "pos": {
+        "x": 50,
+        "y": 60
+      },
+      "connections": [
+        "huolian_gate",
+        "huolian_task",
+        "huolian_forge",
+        "huolian_alchemy",
+        "huolian_arena",
+        "huolian_storage",
+        "huolian_garden",
+        "huolian_fire_room",
+        "huolian_furnace"
+      ],
+      "enterable": true,
+      "building": "plaza",
+      "sect": "huolian"
+    },
+    "huolian_task": {
+      "id": "huolian_task",
+      "name": "火炼宗·任务堂",
+      "type": "building",
+      "pos": {
+        "x": 52,
+        "y": 60
+      },
+      "connections": [
+        "huolian_gate",
+        "huolian_plaza",
+        "huolian_forge",
+        "huolian_alchemy",
+        "huolian_arena",
+        "huolian_storage",
+        "huolian_garden",
+        "huolian_fire_room",
+        "huolian_furnace"
+      ],
+      "enterable": true,
+      "building": "task_hall",
+      "sect": "huolian"
+    },
+    "huolian_forge": {
+      "id": "huolian_forge",
+      "name": "火炼宗·炼器室",
+      "type": "building",
+      "pos": {
+        "x": 50,
+        "y": 58
+      },
+      "connections": [
+        "huolian_gate",
+        "huolian_plaza",
+        "huolian_task",
+        "huolian_alchemy",
+        "huolian_arena",
+        "huolian_storage",
+        "huolian_garden",
+        "huolian_fire_room",
+        "huolian_furnace"
+      ],
+      "enterable": true,
+      "building": "forge",
+      "sect": "huolian"
+    },
+    "huolian_alchemy": {
+      "id": "huolian_alchemy",
+      "name": "火炼宗·炼丹房",
+      "type": "building",
+      "pos": {
+        "x": 52,
+        "y": 58
+      },
+      "connections": [
+        "huolian_gate",
+        "huolian_plaza",
+        "huolian_task",
+        "huolian_forge",
+        "huolian_arena",
+        "huolian_storage",
+        "huolian_garden",
+        "huolian_fire_room",
+        "huolian_furnace"
+      ],
+      "enterable": true,
+      "building": "alchemy",
+      "sect": "huolian"
+    },
+    "huolian_arena": {
+      "id": "huolian_arena",
+      "name": "火炼宗·演武堂",
+      "type": "building",
+      "pos": {
+        "x": 48,
+        "y": 60
+      },
+      "connections": [
+        "huolian_gate",
+        "huolian_plaza",
+        "huolian_task",
+        "huolian_forge",
+        "huolian_alchemy",
+        "huolian_storage",
+        "huolian_garden",
+        "huolian_fire_room",
+        "huolian_furnace"
+      ],
+      "enterable": true,
+      "building": "arena",
+      "sect": "huolian"
+    },
+    "huolian_storage": {
+      "id": "huolian_storage",
+      "name": "火炼宗·仓库",
+      "type": "building",
+      "pos": {
+        "x": 48,
+        "y": 58
+      },
+      "connections": [
+        "huolian_gate",
+        "huolian_plaza",
+        "huolian_task",
+        "huolian_forge",
+        "huolian_alchemy",
+        "huolian_arena",
+        "huolian_garden",
+        "huolian_fire_room",
+        "huolian_furnace"
+      ],
+      "enterable": true,
+      "building": "storage",
+      "sect": "huolian"
+    },
+    "huolian_garden": {
+      "id": "huolian_garden",
+      "name": "火炼宗·药田",
+      "type": "building",
+      "pos": {
+        "x": 52,
+        "y": 62
+      },
+      "connections": [
+        "huolian_gate",
+        "huolian_plaza",
+        "huolian_task",
+        "huolian_forge",
+        "huolian_alchemy",
+        "huolian_arena",
+        "huolian_storage",
+        "huolian_fire_room",
+        "huolian_furnace"
+      ],
+      "enterable": true,
+      "building": "garden",
+      "sect": "huolian"
+    },
+    "huolian_fire_room": {
+      "id": "huolian_fire_room",
+      "name": "火炼宗·地火丹室",
+      "type": "building",
+      "pos": {
+        "x": 54,
+        "y": 60
+      },
+      "connections": [
+        "huolian_gate",
+        "huolian_plaza",
+        "huolian_task",
+        "huolian_forge",
+        "huolian_alchemy",
+        "huolian_arena",
+        "huolian_storage",
+        "huolian_garden",
+        "huolian_furnace"
+      ],
+      "enterable": true,
+      "building": "special_dual",
+      "sect": "huolian"
+    },
+    "huolian_furnace": {
+      "id": "huolian_furnace",
+      "name": "火炼宗·熔炉",
+      "type": "building",
+      "pos": {
+        "x": 54,
+        "y": 58
+      },
+      "connections": [
+        "huolian_gate",
+        "huolian_plaza",
+        "huolian_task",
+        "huolian_forge",
+        "huolian_alchemy",
+        "huolian_arena",
+        "huolian_storage",
+        "huolian_garden",
+        "huolian_fire_room"
+      ],
+      "enterable": true,
+      "building": "special_batch_forge",
+      "sect": "huolian"
+    },
+    "scorching_waste": {
+      "id": "scorching_waste",
+      "name": "灼热荒地",
+      "type": "wild",
+      "pos": {
+        "x": 50,
+        "y": 64
+      },
+      "connections": [
+        "huolian_gate",
+        "fire_crystal_mine",
+        "scorching_sand",
+        "south_cave_2",
+        "huolian_outer_1"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "desert",
+      "spawnTable": "desert_lv2",
+      "refreshMinutes": 5
+    },
+    "fire_crystal_mine": {
+      "id": "fire_crystal_mine",
+      "name": "火晶矿场",
+      "type": "wild",
+      "pos": {
+        "x": 48,
+        "y": 64
+      },
+      "connections": [
+        "scorching_waste",
+        "earth_fire_room_wild"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "desert",
+      "spawnTable": "desert_lv3",
+      "refreshMinutes": 10
+    },
+    "lava_rift": {
+      "id": "lava_rift",
+      "name": "熔岩裂缝",
+      "type": "wild",
+      "pos": {
+        "x": 52,
+        "y": 66
+      },
+      "connections": [
+        "scorching_sand",
+        "volcano_crater",
+        "ember_cave"
+      ],
+      "enterable": true,
+      "level": 5,
+      "biome": "desert",
+      "spawnTable": "desert_lv5",
+      "refreshMinutes": 20
+    },
+    "earth_fire_room_wild": {
+      "id": "earth_fire_room_wild",
+      "name": "地火丹室外围",
+      "type": "wild",
+      "pos": {
+        "x": 46,
+        "y": 66
+      },
+      "connections": [
+        "fire_crystal_mine",
+        "obsidian_field",
+        "extra_10"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "desert",
+      "spawnTable": "desert_lv4",
+      "refreshMinutes": 10
+    },
+    "volcano_crater": {
+      "id": "volcano_crater",
+      "name": "火山口",
+      "type": "wild",
+      "pos": {
+        "x": 54,
+        "y": 68
+      },
+      "connections": [
+        "lava_rift",
+        "lava_core",
+        "phoenix_peak",
+        "hidden_volcano_shrine"
+      ],
+      "enterable": true,
+      "level": 7,
+      "biome": "desert",
+      "spawnTable": "desert_lv7",
+      "refreshMinutes": 30
+    },
+    "lava_core": {
+      "id": "lava_core",
+      "name": "熔岩核心",
+      "type": "wild",
+      "pos": {
+        "x": 52,
+        "y": 70
+      },
+      "connections": [
+        "volcano_crater",
+        "fire_spirit_nest",
+        "phoenix_peak",
+        "cross_s_3"
+      ],
+      "enterable": true,
+      "level": 8,
+      "biome": "desert",
+      "spawnTable": "desert_lv8",
+      "refreshMinutes": 30,
+      "boss": true
+    },
+    "fire_spirit_nest": {
+      "id": "fire_spirit_nest",
+      "name": "火灵巢穴",
+      "type": "wild",
+      "pos": {
+        "x": 56,
+        "y": 68
+      },
+      "connections": [
+        "fire_pond",
+        "lava_core"
+      ],
+      "enterable": true,
+      "level": 7,
+      "biome": "desert",
+      "spawnTable": "desert_lv7",
+      "refreshMinutes": 30
+    },
+    "scorching_sand": {
+      "id": "scorching_sand",
+      "name": "烈沙丘",
+      "type": "wild",
+      "pos": {
+        "x": 50,
+        "y": 66
+      },
+      "connections": [
+        "scorching_waste",
+        "lava_rift",
+        "ember_cave",
+        "se_path_1"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "desert",
+      "spawnTable": "desert_lv3",
+      "refreshMinutes": 10
+    },
+    "sand_storm": {
+      "id": "sand_storm",
+      "name": "沙暴区",
+      "type": "wild",
+      "pos": {
+        "x": 48,
+        "y": 68
+      },
+      "connections": [
+        "obsidian_field",
+        "ember_cave"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "desert",
+      "spawnTable": "desert_lv4",
+      "refreshMinutes": 10
+    },
+    "fire_pond": {
+      "id": "fire_pond",
+      "name": "火池",
+      "type": "wild",
+      "pos": {
+        "x": 56,
+        "y": 66
+      },
+      "connections": [
+        "ember_cave",
+        "fire_spirit_nest",
+        "huolian_outer_2"
+      ],
+      "enterable": true,
+      "level": 6,
+      "biome": "desert",
+      "spawnTable": "desert_lv6",
+      "refreshMinutes": 20
+    },
+    "obsidian_field": {
+      "id": "obsidian_field",
+      "name": "黑曜石场",
+      "type": "wild",
+      "pos": {
+        "x": 46,
+        "y": 68
+      },
+      "connections": [
+        "earth_fire_room_wild",
+        "sand_storm"
+      ],
+      "enterable": true,
+      "level": 5,
+      "biome": "desert",
+      "spawnTable": "desert_lv5",
+      "refreshMinutes": 20
+    },
+    "phoenix_peak": {
+      "id": "phoenix_peak",
+      "name": "凤凰峰",
+      "type": "wild",
+      "pos": {
+        "x": 54,
+        "y": 70
+      },
+      "connections": [
+        "volcano_crater",
+        "lava_core",
+        "teleport_fire_south"
+      ],
+      "enterable": true,
+      "level": 8,
+      "biome": "desert",
+      "spawnTable": "desert_lv8",
+      "refreshMinutes": 30
+    },
+    "ember_cave": {
+      "id": "ember_cave",
+      "name": "余烬洞穴",
+      "type": "wild",
+      "pos": {
+        "x": 50,
+        "y": 68
+      },
+      "connections": [
+        "lava_rift",
+        "fire_pond",
+        "sand_storm",
+        "scorching_sand",
+        "hidden_lava_tube",
+        "cross_s_1"
+      ],
+      "enterable": true,
+      "level": 6,
+      "biome": "desert",
+      "spawnTable": "desert_lv6",
+      "refreshMinutes": 20
+    },
+    "bingji_gate": {
+      "id": "bingji_gate",
+      "name": "冰极宗·山门",
+      "type": "building",
+      "pos": {
+        "x": 50,
+        "y": 22
+      },
+      "connections": [
+        "bingji_plaza",
+        "bingji_task",
+        "bingji_forge",
+        "bingji_alchemy",
+        "bingji_arena",
+        "bingji_storage",
+        "bingji_garden",
+        "bingji_jade_bed",
+        "bingji_crystal_cave",
+        "central_plain_3",
+        "ice_cliff_path",
+        "snowfield_outer",
+        "frost_forest",
+        "n_path_4"
+      ],
+      "enterable": true,
+      "building": "sect_gate",
+      "sect": "bingji",
+      "teleport": true
+    },
+    "bingji_plaza": {
+      "id": "bingji_plaza",
+      "name": "冰极宗·广场",
+      "type": "building",
+      "pos": {
+        "x": 50,
+        "y": 24
+      },
+      "connections": [
+        "bingji_gate",
+        "bingji_task",
+        "bingji_forge",
+        "bingji_alchemy",
+        "bingji_arena",
+        "bingji_storage",
+        "bingji_garden",
+        "bingji_jade_bed",
+        "bingji_crystal_cave"
+      ],
+      "enterable": true,
+      "building": "plaza",
+      "sect": "bingji"
+    },
+    "bingji_task": {
+      "id": "bingji_task",
+      "name": "冰极宗·任务堂",
+      "type": "building",
+      "pos": {
+        "x": 52,
+        "y": 24
+      },
+      "connections": [
+        "bingji_gate",
+        "bingji_plaza",
+        "bingji_forge",
+        "bingji_alchemy",
+        "bingji_arena",
+        "bingji_storage",
+        "bingji_garden",
+        "bingji_jade_bed",
+        "bingji_crystal_cave"
+      ],
+      "enterable": true,
+      "building": "task_hall",
+      "sect": "bingji"
+    },
+    "bingji_forge": {
+      "id": "bingji_forge",
+      "name": "冰极宗·炼器室",
+      "type": "building",
+      "pos": {
+        "x": 50,
+        "y": 26
+      },
+      "connections": [
+        "bingji_gate",
+        "bingji_plaza",
+        "bingji_task",
+        "bingji_alchemy",
+        "bingji_arena",
+        "bingji_storage",
+        "bingji_garden",
+        "bingji_jade_bed",
+        "bingji_crystal_cave"
+      ],
+      "enterable": true,
+      "building": "forge",
+      "sect": "bingji"
+    },
+    "bingji_alchemy": {
+      "id": "bingji_alchemy",
+      "name": "冰极宗·炼丹房",
+      "type": "building",
+      "pos": {
+        "x": 52,
+        "y": 26
+      },
+      "connections": [
+        "bingji_gate",
+        "bingji_plaza",
+        "bingji_task",
+        "bingji_forge",
+        "bingji_arena",
+        "bingji_storage",
+        "bingji_garden",
+        "bingji_jade_bed",
+        "bingji_crystal_cave"
+      ],
+      "enterable": true,
+      "building": "alchemy",
+      "sect": "bingji"
+    },
+    "bingji_arena": {
+      "id": "bingji_arena",
+      "name": "冰极宗·演武堂",
+      "type": "building",
+      "pos": {
+        "x": 48,
+        "y": 24
+      },
+      "connections": [
+        "bingji_gate",
+        "bingji_plaza",
+        "bingji_task",
+        "bingji_forge",
+        "bingji_alchemy",
+        "bingji_storage",
+        "bingji_garden",
+        "bingji_jade_bed",
+        "bingji_crystal_cave"
+      ],
+      "enterable": true,
+      "building": "arena",
+      "sect": "bingji"
+    },
+    "bingji_storage": {
+      "id": "bingji_storage",
+      "name": "冰极宗·仓库",
+      "type": "building",
+      "pos": {
+        "x": 48,
+        "y": 26
+      },
+      "connections": [
+        "bingji_gate",
+        "bingji_plaza",
+        "bingji_task",
+        "bingji_forge",
+        "bingji_alchemy",
+        "bingji_arena",
+        "bingji_garden",
+        "bingji_jade_bed",
+        "bingji_crystal_cave"
+      ],
+      "enterable": true,
+      "building": "storage",
+      "sect": "bingji"
+    },
+    "bingji_garden": {
+      "id": "bingji_garden",
+      "name": "冰极宗·药田",
+      "type": "building",
+      "pos": {
+        "x": 52,
+        "y": 22
+      },
+      "connections": [
+        "bingji_gate",
+        "bingji_plaza",
+        "bingji_task",
+        "bingji_forge",
+        "bingji_alchemy",
+        "bingji_arena",
+        "bingji_storage",
+        "bingji_jade_bed",
+        "bingji_crystal_cave"
+      ],
+      "enterable": true,
+      "building": "garden",
+      "sect": "bingji"
+    },
+    "bingji_jade_bed": {
+      "id": "bingji_jade_bed",
+      "name": "冰极宗·寒玉床",
+      "type": "building",
+      "pos": {
+        "x": 46,
+        "y": 24
+      },
+      "connections": [
+        "bingji_gate",
+        "bingji_plaza",
+        "bingji_task",
+        "bingji_forge",
+        "bingji_alchemy",
+        "bingji_arena",
+        "bingji_storage",
+        "bingji_garden",
+        "bingji_crystal_cave"
+      ],
+      "enterable": true,
+      "building": "special_cultivate",
+      "sect": "bingji"
+    },
+    "bingji_crystal_cave": {
+      "id": "bingji_crystal_cave",
+      "name": "冰极宗·冰晶洞",
+      "type": "building",
+      "pos": {
+        "x": 46,
+        "y": 26
+      },
+      "connections": [
+        "bingji_gate",
+        "bingji_plaza",
+        "bingji_task",
+        "bingji_forge",
+        "bingji_alchemy",
+        "bingji_arena",
+        "bingji_storage",
+        "bingji_garden",
+        "bingji_jade_bed"
+      ],
+      "enterable": true,
+      "building": "special_secret",
+      "sect": "bingji"
+    },
+    "ice_cliff_path": {
+      "id": "ice_cliff_path",
+      "name": "冰崖栈道",
+      "type": "wild",
+      "pos": {
+        "x": 50,
+        "y": 20
+      },
+      "connections": [
+        "bingji_gate",
+        "permafrost",
+        "ice_cave_mid",
+        "bingji_outer_1",
+        "final_4"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "ice",
+      "spawnTable": "ice_lv3",
+      "refreshMinutes": 10
+    },
+    "snowfield_outer": {
+      "id": "snowfield_outer",
+      "name": "雪原外围",
+      "type": "wild",
+      "pos": {
+        "x": 48,
+        "y": 20
+      },
+      "connections": [
+        "bingji_gate",
+        "ice_crystal_mine",
+        "nw_path_3"
+      ],
+      "enterable": true,
+      "level": 1,
+      "biome": "ice",
+      "spawnTable": "ice_lv1",
+      "refreshMinutes": 5
+    },
+    "ice_crystal_mine": {
+      "id": "ice_crystal_mine",
+      "name": "冰晶矿场",
+      "type": "wild",
+      "pos": {
+        "x": 52,
+        "y": 18
+      },
+      "connections": [
+        "snowfield_outer",
+        "frozen_lake",
+        "frost_forest"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "ice",
+      "spawnTable": "ice_lv2",
+      "refreshMinutes": 5
+    },
+    "permafrost": {
+      "id": "permafrost",
+      "name": "万年冰川",
+      "type": "wild",
+      "pos": {
+        "x": 48,
+        "y": 16
+      },
+      "connections": [
+        "ice_cliff_path",
+        "snow_peak"
+      ],
+      "enterable": true,
+      "level": 5,
+      "biome": "ice",
+      "spawnTable": "ice_lv5",
+      "refreshMinutes": 20
+    },
+    "ice_cave_mid": {
+      "id": "ice_cave_mid",
+      "name": "冰窟中层",
+      "type": "wild",
+      "pos": {
+        "x": 52,
+        "y": 16
+      },
+      "connections": [
+        "ice_cliff_path",
+        "ice_cave_deep",
+        "aurora_plain",
+        "cross_n_1"
+      ],
+      "enterable": true,
+      "level": 6,
+      "biome": "ice",
+      "spawnTable": "ice_lv6",
+      "refreshMinutes": 20
+    },
+    "ice_cave_deep": {
+      "id": "ice_cave_deep",
+      "name": "冰窟底层",
+      "type": "wild",
+      "pos": {
+        "x": 50,
+        "y": 14
+      },
+      "connections": [
+        "ice_cave_mid",
+        "cold_abyss"
+      ],
+      "enterable": true,
+      "level": 7,
+      "biome": "ice",
+      "spawnTable": "ice_lv7",
+      "refreshMinutes": 30
+    },
+    "cold_abyss": {
+      "id": "cold_abyss",
+      "name": "寒渊",
+      "type": "wild",
+      "pos": {
+        "x": 52,
+        "y": 12
+      },
+      "connections": [
+        "ice_cave_deep",
+        "frozen_soul",
+        "cross_n_3"
+      ],
+      "enterable": true,
+      "level": 8,
+      "biome": "ice",
+      "spawnTable": "ice_lv8",
+      "refreshMinutes": 30,
+      "boss": true
+    },
+    "frozen_lake": {
+      "id": "frozen_lake",
+      "name": "冰封湖",
+      "type": "wild",
+      "pos": {
+        "x": 46,
+        "y": 18
+      },
+      "connections": [
+        "ice_crystal_mine",
+        "snow_peak",
+        "hidden_crystal_cave",
+        "bingji_outer_1",
+        "extra_9"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "ice",
+      "spawnTable": "ice_lv3",
+      "refreshMinutes": 10
+    },
+    "snow_peak": {
+      "id": "snow_peak",
+      "name": "雪峰",
+      "type": "wild",
+      "pos": {
+        "x": 44,
+        "y": 16
+      },
+      "connections": [
+        "permafrost",
+        "frozen_lake",
+        "ice_spirit_realm",
+        "hidden_snow_temple"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "ice",
+      "spawnTable": "ice_lv4",
+      "refreshMinutes": 10
+    },
+    "frost_forest": {
+      "id": "frost_forest",
+      "name": "霜木林",
+      "type": "wild",
+      "pos": {
+        "x": 54,
+        "y": 20
+      },
+      "connections": [
+        "bingji_gate",
+        "aurora_plain",
+        "ice_crystal_mine",
+        "n_frozen_tree",
+        "bingji_outer_2"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "ice",
+      "spawnTable": "ice_lv2",
+      "refreshMinutes": 5
+    },
+    "aurora_plain": {
+      "id": "aurora_plain",
+      "name": "极光平原",
+      "type": "wild",
+      "pos": {
+        "x": 54,
+        "y": 18
+      },
+      "connections": [
+        "frost_forest",
+        "ice_cave_mid",
+        "bingji_outer_2"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "ice",
+      "spawnTable": "ice_lv4",
+      "refreshMinutes": 10
+    },
+    "ice_spirit_realm": {
+      "id": "ice_spirit_realm",
+      "name": "冰灵境",
+      "type": "wild",
+      "pos": {
+        "x": 44,
+        "y": 14
+      },
+      "connections": [
+        "snow_peak",
+        "frozen_soul"
+      ],
+      "enterable": true,
+      "level": 6,
+      "biome": "ice",
+      "spawnTable": "ice_lv6",
+      "refreshMinutes": 20
+    },
+    "frozen_soul": {
+      "id": "frozen_soul",
+      "name": "冰魂冢",
+      "type": "wild",
+      "pos": {
+        "x": 46,
+        "y": 12
+      },
+      "connections": [
+        "ice_spirit_realm",
+        "cold_abyss",
+        "teleport_ice_north",
+        "hidden_dragon"
+      ],
+      "enterable": true,
+      "level": 7,
+      "biome": "ice",
+      "spawnTable": "ice_lv7",
+      "refreshMinutes": 30
+    },
+    "wandu_gate": {
+      "id": "wandu_gate",
+      "name": "万毒门·山门",
+      "type": "building",
+      "pos": {
+        "x": 62,
+        "y": 62
+      },
+      "connections": [
+        "wandu_plaza",
+        "wandu_task",
+        "wandu_forge",
+        "wandu_alchemy",
+        "wandu_arena",
+        "wandu_storage",
+        "wandu_garden",
+        "wandu_gu_cave",
+        "wandu_poison_pool",
+        "central_plain_2",
+        "poison_swamp",
+        "miasma_forest",
+        "se_path_3",
+        "e_path_5"
+      ],
+      "enterable": true,
+      "building": "sect_gate",
+      "sect": "wandu",
+      "teleport": true
+    },
+    "wandu_plaza": {
+      "id": "wandu_plaza",
+      "name": "万毒门·广场",
+      "type": "building",
+      "pos": {
+        "x": 62,
+        "y": 60
+      },
+      "connections": [
+        "wandu_gate",
+        "wandu_task",
+        "wandu_forge",
+        "wandu_alchemy",
+        "wandu_arena",
+        "wandu_storage",
+        "wandu_garden",
+        "wandu_gu_cave",
+        "wandu_poison_pool"
+      ],
+      "enterable": true,
+      "building": "plaza",
+      "sect": "wandu"
+    },
+    "wandu_task": {
+      "id": "wandu_task",
+      "name": "万毒门·任务堂",
+      "type": "building",
+      "pos": {
+        "x": 64,
+        "y": 60
+      },
+      "connections": [
+        "wandu_gate",
+        "wandu_plaza",
+        "wandu_forge",
+        "wandu_alchemy",
+        "wandu_arena",
+        "wandu_storage",
+        "wandu_garden",
+        "wandu_gu_cave",
+        "wandu_poison_pool"
+      ],
+      "enterable": true,
+      "building": "task_hall",
+      "sect": "wandu"
+    },
+    "wandu_forge": {
+      "id": "wandu_forge",
+      "name": "万毒门·炼器室",
+      "type": "building",
+      "pos": {
+        "x": 62,
+        "y": 58
+      },
+      "connections": [
+        "wandu_gate",
+        "wandu_plaza",
+        "wandu_task",
+        "wandu_alchemy",
+        "wandu_arena",
+        "wandu_storage",
+        "wandu_garden",
+        "wandu_gu_cave",
+        "wandu_poison_pool"
+      ],
+      "enterable": true,
+      "building": "forge",
+      "sect": "wandu"
+    },
+    "wandu_alchemy": {
+      "id": "wandu_alchemy",
+      "name": "万毒门·炼丹房",
+      "type": "building",
+      "pos": {
+        "x": 64,
+        "y": 58
+      },
+      "connections": [
+        "wandu_gate",
+        "wandu_plaza",
+        "wandu_task",
+        "wandu_forge",
+        "wandu_arena",
+        "wandu_storage",
+        "wandu_garden",
+        "wandu_gu_cave",
+        "wandu_poison_pool"
+      ],
+      "enterable": true,
+      "building": "alchemy",
+      "sect": "wandu"
+    },
+    "wandu_arena": {
+      "id": "wandu_arena",
+      "name": "万毒门·演武堂",
+      "type": "building",
+      "pos": {
+        "x": 60,
+        "y": 60
+      },
+      "connections": [
+        "wandu_gate",
+        "wandu_plaza",
+        "wandu_task",
+        "wandu_forge",
+        "wandu_alchemy",
+        "wandu_storage",
+        "wandu_garden",
+        "wandu_gu_cave",
+        "wandu_poison_pool"
+      ],
+      "enterable": true,
+      "building": "arena",
+      "sect": "wandu"
+    },
+    "wandu_storage": {
+      "id": "wandu_storage",
+      "name": "万毒门·仓库",
+      "type": "building",
+      "pos": {
+        "x": 60,
+        "y": 58
+      },
+      "connections": [
+        "wandu_gate",
+        "wandu_plaza",
+        "wandu_task",
+        "wandu_forge",
+        "wandu_alchemy",
+        "wandu_arena",
+        "wandu_garden",
+        "wandu_gu_cave",
+        "wandu_poison_pool"
+      ],
+      "enterable": true,
+      "building": "storage",
+      "sect": "wandu"
+    },
+    "wandu_garden": {
+      "id": "wandu_garden",
+      "name": "万毒门·药田",
+      "type": "building",
+      "pos": {
+        "x": 64,
+        "y": 62
+      },
+      "connections": [
+        "wandu_gate",
+        "wandu_plaza",
+        "wandu_task",
+        "wandu_forge",
+        "wandu_alchemy",
+        "wandu_arena",
+        "wandu_storage",
+        "wandu_gu_cave",
+        "wandu_poison_pool"
+      ],
+      "enterable": true,
+      "building": "garden",
+      "sect": "wandu"
+    },
+    "wandu_gu_cave": {
+      "id": "wandu_gu_cave",
+      "name": "万毒门·蛊窟",
+      "type": "building",
+      "pos": {
+        "x": 66,
+        "y": 60
+      },
+      "connections": [
+        "wandu_gate",
+        "wandu_plaza",
+        "wandu_task",
+        "wandu_forge",
+        "wandu_alchemy",
+        "wandu_arena",
+        "wandu_storage",
+        "wandu_garden",
+        "wandu_poison_pool"
+      ],
+      "enterable": true,
+      "building": "special_poison",
+      "sect": "wandu"
+    },
+    "wandu_poison_pool": {
+      "id": "wandu_poison_pool",
+      "name": "万毒门·毒池",
+      "type": "building",
+      "pos": {
+        "x": 66,
+        "y": 58
+      },
+      "connections": [
+        "wandu_gate",
+        "wandu_plaza",
+        "wandu_task",
+        "wandu_forge",
+        "wandu_alchemy",
+        "wandu_arena",
+        "wandu_storage",
+        "wandu_garden",
+        "wandu_gu_cave"
+      ],
+      "enterable": true,
+      "building": "special_poison_forge",
+      "sect": "wandu"
+    },
+    "poison_swamp": {
+      "id": "poison_swamp",
+      "name": "毒瘴沼泽",
+      "type": "wild",
+      "pos": {
+        "x": 62,
+        "y": 64
+      },
+      "connections": [
+        "wandu_gate",
+        "snake_cave",
+        "rotten_wood",
+        "cursed_marsh",
+        "se_ash",
+        "wandu_outer_1"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "swamp",
+      "spawnTable": "swamp_lv2",
+      "refreshMinutes": 5
+    },
+    "snake_cave": {
+      "id": "snake_cave",
+      "name": "蛇窟",
+      "type": "wild",
+      "pos": {
+        "x": 60,
+        "y": 64
+      },
+      "connections": [
+        "poison_swamp",
+        "poison_pond_deep",
+        "cursed_marsh"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "swamp",
+      "spawnTable": "swamp_lv3",
+      "refreshMinutes": 10
+    },
+    "rotten_wood": {
+      "id": "rotten_wood",
+      "name": "腐木林",
+      "type": "wild",
+      "pos": {
+        "x": 62,
+        "y": 66
+      },
+      "connections": [
+        "poison_swamp",
+        "ten_thousand_bugs",
+        "extra_5",
+        "final_6"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "swamp",
+      "spawnTable": "swamp_lv4",
+      "refreshMinutes": 10
+    },
+    "poison_pond_deep": {
+      "id": "poison_pond_deep",
+      "name": "毒潭深处",
+      "type": "wild",
+      "pos": {
+        "x": 60,
+        "y": 66
+      },
+      "connections": [
+        "snake_cave",
+        "poison_mist"
+      ],
+      "enterable": true,
+      "level": 5,
+      "biome": "swamp",
+      "spawnTable": "swamp_lv5",
+      "refreshMinutes": 20
+    },
+    "ten_thousand_bugs": {
+      "id": "ten_thousand_bugs",
+      "name": "万虫谷",
+      "type": "wild",
+      "pos": {
+        "x": 64,
+        "y": 68
+      },
+      "connections": [
+        "rotten_wood",
+        "gu_cave_wild",
+        "wandu_outer_2"
+      ],
+      "enterable": true,
+      "level": 6,
+      "biome": "swamp",
+      "spawnTable": "swamp_lv6",
+      "refreshMinutes": 20
+    },
+    "gu_cave_wild": {
+      "id": "gu_cave_wild",
+      "name": "蛊窟外围",
+      "type": "wild",
+      "pos": {
+        "x": 62,
+        "y": 70
+      },
+      "connections": [
+        "ten_thousand_bugs",
+        "wandu_temple"
+      ],
+      "enterable": true,
+      "level": 7,
+      "biome": "swamp",
+      "spawnTable": "swamp_lv7",
+      "refreshMinutes": 30
+    },
+    "wandu_temple": {
+      "id": "wandu_temple",
+      "name": "万毒圣殿",
+      "type": "wild",
+      "pos": {
+        "x": 60,
+        "y": 70
+      },
+      "connections": [
+        "poison_mist",
+        "gu_cave_wild",
+        "insect_mother",
+        "final_19"
+      ],
+      "enterable": true,
+      "level": 8,
+      "biome": "swamp",
+      "spawnTable": "swamp_lv8",
+      "refreshMinutes": 30,
+      "boss": true
+    },
+    "miasma_forest": {
+      "id": "miasma_forest",
+      "name": "瘴气林",
+      "type": "wild",
+      "pos": {
+        "x": 64,
+        "y": 64
+      },
+      "connections": [
+        "wandu_gate",
+        "toxic_river"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "swamp",
+      "spawnTable": "swamp_lv3",
+      "refreshMinutes": 10
+    },
+    "toxic_river": {
+      "id": "toxic_river",
+      "name": "毒河",
+      "type": "wild",
+      "pos": {
+        "x": 66,
+        "y": 66
+      },
+      "connections": [
+        "miasma_forest",
+        "spider_web",
+        "hidden_poison_garden"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "swamp",
+      "spawnTable": "swamp_lv4",
+      "refreshMinutes": 10
+    },
+    "spider_web": {
+      "id": "spider_web",
+      "name": "蛛网谷",
+      "type": "wild",
+      "pos": {
+        "x": 66,
+        "y": 68
+      },
+      "connections": [
+        "toxic_river",
+        "insect_mother",
+        "teleport_swamp_east",
+        "extra_6"
+      ],
+      "enterable": true,
+      "level": 5,
+      "biome": "swamp",
+      "spawnTable": "swamp_lv5",
+      "refreshMinutes": 20
+    },
+    "insect_mother": {
+      "id": "insect_mother",
+      "name": "虫母巢",
+      "type": "wild",
+      "pos": {
+        "x": 64,
+        "y": 70
+      },
+      "connections": [
+        "spider_web",
+        "wandu_temple",
+        "cross_se_3"
+      ],
+      "enterable": true,
+      "level": 7,
+      "biome": "swamp",
+      "spawnTable": "swamp_lv7",
+      "refreshMinutes": 30
+    },
+    "poison_mist": {
+      "id": "poison_mist",
+      "name": "毒雾区",
+      "type": "wild",
+      "pos": {
+        "x": 58,
+        "y": 68
+      },
+      "connections": [
+        "poison_pond_deep",
+        "wandu_temple",
+        "cursed_marsh"
+      ],
+      "enterable": true,
+      "level": 6,
+      "biome": "swamp",
+      "spawnTable": "swamp_lv6",
+      "refreshMinutes": 20
+    },
+    "cursed_marsh": {
+      "id": "cursed_marsh",
+      "name": "诅咒沼泽",
+      "type": "wild",
+      "pos": {
+        "x": 58,
+        "y": 66
+      },
+      "connections": [
+        "snake_cave",
+        "poison_mist",
+        "poison_swamp"
+      ],
+      "enterable": true,
+      "level": 6,
+      "biome": "swamp",
+      "spawnTable": "swamp_lv6",
+      "refreshMinutes": 20
+    },
+    "teleport_ice_north": {
+      "id": "teleport_ice_north",
+      "name": "冰原哨站",
+      "type": "building",
+      "pos": {
+        "x": 46,
+        "y": 10
+      },
+      "connections": [
+        "frozen_soul"
+      ],
+      "enterable": true,
+      "building": "teleport_point",
+      "sect": "",
+      "teleport": true
+    },
+    "teleport_fire_south": {
+      "id": "teleport_fire_south",
+      "name": "火山前哨",
+      "type": "building",
+      "pos": {
+        "x": 54,
+        "y": 72
+      },
+      "connections": [
+        "phoenix_peak"
+      ],
+      "enterable": true,
+      "building": "teleport_point",
+      "sect": "",
+      "teleport": true
+    },
+    "teleport_swamp_east": {
+      "id": "teleport_swamp_east",
+      "name": "毒沼驿站",
+      "type": "building",
+      "pos": {
+        "x": 68,
+        "y": 68
+      },
+      "connections": [
+        "spider_web"
+      ],
+      "enterable": true,
+      "building": "teleport_point",
+      "sect": "",
+      "teleport": true
+    },
+    "hidden_cave": {
+      "id": "hidden_cave",
+      "name": "神秘洞府",
+      "type": "wild",
+      "pos": {
+        "x": 56,
+        "y": 50
+      },
+      "connections": [
+        "lightning_lake",
+        "hidden_island"
+      ],
+      "enterable": true,
+      "level": 5,
+      "biome": "cave",
+      "spawnTable": "cave_lv5",
+      "refreshMinutes": 20,
+      "secret": true
+    },
+    "hidden_island": {
+      "id": "hidden_island",
+      "name": "海外仙岛",
+      "type": "wild",
+      "pos": {
+        "x": 70,
+        "y": 50
+      },
+      "connections": [
+        "hidden_cave",
+        "secret_island_1"
+      ],
+      "enterable": true,
+      "level": 7,
+      "biome": "island",
+      "spawnTable": "island_lv7",
+      "refreshMinutes": 30,
+      "secret": true
+    },
+    "hidden_realm": {
+      "id": "hidden_realm",
+      "name": "虚空秘境",
+      "type": "wild",
+      "pos": {
+        "x": 30,
+        "y": 50
+      },
+      "connections": [
+        "secret_void_1"
+      ],
+      "enterable": true,
+      "level": 8,
+      "biome": "void",
+      "spawnTable": "void_lv8",
+      "refreshMinutes": 30,
+      "secret": true
+    },
+    "hidden_spring": {
+      "id": "hidden_spring",
+      "name": "灵泉",
+      "type": "wild",
+      "pos": {
+        "x": 44,
+        "y": 52
+      },
+      "connections": [
+        "central_plain_1"
+      ],
+      "enterable": true,
+      "level": 1,
+      "biome": "spring",
+      "spawnTable": "spring_lv1",
+      "refreshMinutes": 5,
+      "secret": true
+    },
+    "hidden_dragon": {
+      "id": "hidden_dragon",
+      "name": "龙穴",
+      "type": "wild",
+      "pos": {
+        "x": 56,
+        "y": 14
+      },
+      "connections": [
+        "frozen_soul",
+        "secret_dragon_1"
+      ],
+      "enterable": true,
+      "level": 8,
+      "biome": "dragon",
+      "spawnTable": "dragon_lv8",
+      "refreshMinutes": 30,
+      "boss": true,
+      "secret": true
+    },
+    "central_ring_n": {
+      "id": "central_ring_n",
+      "name": "中央北道",
+      "type": "wild",
+      "pos": {
+        "x": 50,
+        "y": 44
+      },
+      "connections": [
+        "central_plain_3",
+        "central_ring_e",
+        "central_ring_w",
+        "north_pass",
+        "n_path_1",
+        "plain_north_1",
+        "plain_north_2",
+        "plain_deep_n"
+      ],
+      "enterable": true,
+      "level": 1,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 5
+    },
+    "central_ring_s": {
+      "id": "central_ring_s",
+      "name": "中央南道",
+      "type": "wild",
+      "pos": {
+        "x": 50,
+        "y": 56
+      },
+      "connections": [
+        "central_plain_4",
+        "central_ring_e",
+        "central_ring_w",
+        "south_path_1",
+        "se_path_1",
+        "plain_south_1",
+        "plain_south_2",
+        "plain_deep_s"
+      ],
+      "enterable": true,
+      "level": 1,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 5
+    },
+    "central_ring_e": {
+      "id": "central_ring_e",
+      "name": "中央东道",
+      "type": "wild",
+      "pos": {
+        "x": 56,
+        "y": 50
+      },
+      "connections": [
+        "central_plain_2",
+        "central_ring_n",
+        "central_ring_s",
+        "e_path_1",
+        "plain_east_1",
+        "plain_east_2",
+        "plain_deep_e"
+      ],
+      "enterable": true,
+      "level": 1,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 5
+    },
+    "central_ring_w": {
+      "id": "central_ring_w",
+      "name": "中央西道",
+      "type": "wild",
+      "pos": {
+        "x": 44,
+        "y": 50
+      },
+      "connections": [
+        "central_plain_1",
+        "central_ring_s",
+        "central_ring_n",
+        "west_path_1",
+        "plain_west_1",
+        "plain_west_2",
+        "plain_deep_w"
+      ],
+      "enterable": true,
+      "level": 1,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 5
+    },
+    "north_ridge_1": {
+      "id": "north_ridge_1",
+      "name": "北岭径",
+      "type": "wild",
+      "pos": {
+        "x": 46,
+        "y": 36
+      },
+      "connections": [
+        "wanjian_gate",
+        "north_ridge_2",
+        "north_pass",
+        "nw_path_1",
+        "trail_3"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv2",
+      "refreshMinutes": 5
+    },
+    "north_ridge_2": {
+      "id": "north_ridge_2",
+      "name": "北岭峰",
+      "type": "wild",
+      "pos": {
+        "x": 44,
+        "y": 34
+      },
+      "connections": [
+        "north_ridge_1",
+        "north_ridge_3"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv3",
+      "refreshMinutes": 10
+    },
+    "north_ridge_3": {
+      "id": "north_ridge_3",
+      "name": "北岭深处",
+      "type": "wild",
+      "pos": {
+        "x": 42,
+        "y": 32
+      },
+      "connections": [
+        "north_ridge_2"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv4",
+      "refreshMinutes": 10
+    },
+    "north_pass": {
+      "id": "north_pass",
+      "name": "北隘口",
+      "type": "wild",
+      "pos": {
+        "x": 48,
+        "y": 34
+      },
+      "connections": [
+        "north_ridge_1",
+        "sky_bridge",
+        "north_cliff_1",
+        "central_ring_n",
+        "plain_deep_n"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv3",
+      "refreshMinutes": 10
+    },
+    "sky_bridge": {
+      "id": "sky_bridge",
+      "name": "天桥",
+      "type": "wild",
+      "pos": {
+        "x": 50,
+        "y": 32
+      },
+      "connections": [
+        "north_pass",
+        "cloud_valley"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv4",
+      "refreshMinutes": 10
+    },
+    "cloud_valley": {
+      "id": "cloud_valley",
+      "name": "云谷",
+      "type": "wild",
+      "pos": {
+        "x": 52,
+        "y": 34
+      },
+      "connections": [
+        "aoyun_gate",
+        "sky_bridge",
+        "windy_peak",
+        "n_path_2"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv2",
+      "refreshMinutes": 5
+    },
+    "windy_peak": {
+      "id": "windy_peak",
+      "name": "长风峰",
+      "type": "wild",
+      "pos": {
+        "x": 54,
+        "y": 32
+      },
+      "connections": [
+        "cloud_valley",
+        "north_cliff_3",
+        "aoyun_outer_2"
+      ],
+      "enterable": true,
+      "level": 5,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv5",
+      "refreshMinutes": 20
+    },
+    "north_cliff_1": {
+      "id": "north_cliff_1",
+      "name": "北崖径",
+      "type": "wild",
+      "pos": {
+        "x": 46,
+        "y": 30
+      },
+      "connections": [
+        "north_pass",
+        "north_cliff_2"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv3",
+      "refreshMinutes": 10
+    },
+    "north_cliff_2": {
+      "id": "north_cliff_2",
+      "name": "北崖顶",
+      "type": "wild",
+      "pos": {
+        "x": 50,
+        "y": 28
+      },
+      "connections": [
+        "north_cliff_1",
+        "north_cliff_3",
+        "final_3"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv4",
+      "refreshMinutes": 10
+    },
+    "north_cliff_3": {
+      "id": "north_cliff_3",
+      "name": "北崖尽头",
+      "type": "wild",
+      "pos": {
+        "x": 54,
+        "y": 28
+      },
+      "connections": [
+        "north_cliff_2",
+        "windy_peak"
+      ],
+      "enterable": true,
+      "level": 5,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv5",
+      "refreshMinutes": 20
+    },
+    "west_path_1": {
+      "id": "west_path_1",
+      "name": "西行径",
+      "type": "wild",
+      "pos": {
+        "x": 36,
+        "y": 46
+      },
+      "connections": [
+        "central_ring_w",
+        "west_path_2",
+        "west_hill_1",
+        "west_lake",
+        "plain_west_1",
+        "plain_deep_w",
+        "trail_1"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "forest",
+      "spawnTable": "forest_lv2",
+      "refreshMinutes": 5
+    },
+    "west_path_2": {
+      "id": "west_path_2",
+      "name": "幽谷西道",
+      "type": "wild",
+      "pos": {
+        "x": 34,
+        "y": 50
+      },
+      "connections": [
+        "west_path_1",
+        "west_path_3"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "forest",
+      "spawnTable": "forest_lv3",
+      "refreshMinutes": 10
+    },
+    "west_path_3": {
+      "id": "west_path_3",
+      "name": "密林西缘",
+      "type": "wild",
+      "pos": {
+        "x": 34,
+        "y": 54
+      },
+      "connections": [
+        "west_path_2",
+        "west_path_4",
+        "west_hill_2",
+        "west_lake"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "forest",
+      "spawnTable": "forest_lv2",
+      "refreshMinutes": 5
+    },
+    "west_path_4": {
+      "id": "west_path_4",
+      "name": "迷雾林",
+      "type": "wild",
+      "pos": {
+        "x": 36,
+        "y": 58
+      },
+      "connections": [
+        "west_path_3",
+        "lingmu_gate",
+        "cross_sw_1"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "forest",
+      "spawnTable": "forest_lv3",
+      "refreshMinutes": 10
+    },
+    "west_hill_1": {
+      "id": "west_hill_1",
+      "name": "西丘",
+      "type": "wild",
+      "pos": {
+        "x": 32,
+        "y": 48
+      },
+      "connections": [
+        "west_path_1",
+        "west_hill_2",
+        "west_ruins"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv4",
+      "refreshMinutes": 10
+    },
+    "west_hill_2": {
+      "id": "west_hill_2",
+      "name": "西丘深处",
+      "type": "wild",
+      "pos": {
+        "x": 30,
+        "y": 52
+      },
+      "connections": [
+        "west_hill_1",
+        "west_path_3"
+      ],
+      "enterable": true,
+      "level": 5,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv5",
+      "refreshMinutes": 20
+    },
+    "west_lake": {
+      "id": "west_lake",
+      "name": "西照湖",
+      "type": "wild",
+      "pos": {
+        "x": 38,
+        "y": 52
+      },
+      "connections": [
+        "west_path_1",
+        "west_path_3",
+        "hidden_ancient_tomb"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 10
+    },
+    "west_ruins": {
+      "id": "west_ruins",
+      "name": "西荒遗迹",
+      "type": "wild",
+      "pos": {
+        "x": 32,
+        "y": 44
+      },
+      "connections": [
+        "sword_cliff_path",
+        "west_hill_1",
+        "cross_nw_1",
+        "extra_1"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 10
+    },
+    "south_path_1": {
+      "id": "south_path_1",
+      "name": "南行径",
+      "type": "wild",
+      "pos": {
+        "x": 44,
+        "y": 62
+      },
+      "connections": [
+        "central_ring_s",
+        "south_path_2",
+        "south_meadow",
+        "south_cave_1",
+        "plain_south_1",
+        "trail_4"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "forest",
+      "spawnTable": "forest_lv2",
+      "refreshMinutes": 5
+    },
+    "south_path_2": {
+      "id": "south_path_2",
+      "name": "密林南道",
+      "type": "wild",
+      "pos": {
+        "x": 46,
+        "y": 64
+      },
+      "connections": [
+        "south_path_1",
+        "south_path_3",
+        "hidden_waterfall",
+        "extra_10"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "forest",
+      "spawnTable": "forest_lv3",
+      "refreshMinutes": 10
+    },
+    "south_path_3": {
+      "id": "south_path_3",
+      "name": "林火交界",
+      "type": "wild",
+      "pos": {
+        "x": 48,
+        "y": 62
+      },
+      "connections": [
+        "south_path_2",
+        "huolian_gate",
+        "plain_deep_s"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "desert",
+      "spawnTable": "desert_lv3",
+      "refreshMinutes": 10
+    },
+    "south_meadow": {
+      "id": "south_meadow",
+      "name": "南原草甸",
+      "type": "wild",
+      "pos": {
+        "x": 42,
+        "y": 64
+      },
+      "connections": [
+        "south_path_1",
+        "south_stream",
+        "extra_7"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 5
+    },
+    "south_stream": {
+      "id": "south_stream",
+      "name": "溪流谷",
+      "type": "wild",
+      "pos": {
+        "x": 44,
+        "y": 66
+      },
+      "connections": [
+        "south_meadow",
+        "forest_outer",
+        "extra_2",
+        "final_14"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "forest",
+      "spawnTable": "forest_lv3",
+      "refreshMinutes": 10
+    },
+    "south_cave_1": {
+      "id": "south_cave_1",
+      "name": "南洞窟",
+      "type": "wild",
+      "pos": {
+        "x": 46,
+        "y": 58
+      },
+      "connections": [
+        "south_path_1",
+        "south_cave_2"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "cave",
+      "spawnTable": "cave_lv5",
+      "refreshMinutes": 10
+    },
+    "south_cave_2": {
+      "id": "south_cave_2",
+      "name": "南洞深处",
+      "type": "wild",
+      "pos": {
+        "x": 48,
+        "y": 56
+      },
+      "connections": [
+        "south_cave_1",
+        "scorching_waste"
+      ],
+      "enterable": true,
+      "level": 5,
+      "biome": "cave",
+      "spawnTable": "cave_lv5",
+      "refreshMinutes": 20
+    },
+    "se_path_1": {
+      "id": "se_path_1",
+      "name": "东南径",
+      "type": "wild",
+      "pos": {
+        "x": 56,
+        "y": 62
+      },
+      "connections": [
+        "central_ring_s",
+        "se_path_2",
+        "se_oasis",
+        "se_pond",
+        "scorching_sand",
+        "plain_south_2"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "desert",
+      "spawnTable": "desert_lv3",
+      "refreshMinutes": 10
+    },
+    "se_path_2": {
+      "id": "se_path_2",
+      "name": "火热沙道",
+      "type": "wild",
+      "pos": {
+        "x": 58,
+        "y": 64
+      },
+      "connections": [
+        "se_path_1",
+        "se_path_3",
+        "se_oasis"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "desert",
+      "spawnTable": "desert_lv4",
+      "refreshMinutes": 10
+    },
+    "se_path_3": {
+      "id": "se_path_3",
+      "name": "沼泽入口",
+      "type": "wild",
+      "pos": {
+        "x": 60,
+        "y": 62
+      },
+      "connections": [
+        "se_path_2",
+        "wandu_gate"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "swamp",
+      "spawnTable": "swamp_lv3",
+      "refreshMinutes": 10
+    },
+    "se_oasis": {
+      "id": "se_oasis",
+      "name": "绿洲",
+      "type": "wild",
+      "pos": {
+        "x": 56,
+        "y": 64
+      },
+      "connections": [
+        "se_path_1",
+        "se_path_2",
+        "extra_5"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 5
+    },
+    "se_pond": {
+      "id": "se_pond",
+      "name": "热泉",
+      "type": "wild",
+      "pos": {
+        "x": 58,
+        "y": 60
+      },
+      "connections": [
+        "se_path_1",
+        "se_ash"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "desert",
+      "spawnTable": "desert_lv4",
+      "refreshMinutes": 10
+    },
+    "se_ash": {
+      "id": "se_ash",
+      "name": "灰烬谷",
+      "type": "wild",
+      "pos": {
+        "x": 60,
+        "y": 58
+      },
+      "connections": [
+        "se_pond",
+        "poison_swamp"
+      ],
+      "enterable": true,
+      "level": 5,
+      "biome": "desert",
+      "spawnTable": "desert_lv5",
+      "refreshMinutes": 20
+    },
+    "n_path_1": {
+      "id": "n_path_1",
+      "name": "北行径",
+      "type": "wild",
+      "pos": {
+        "x": 56,
+        "y": 40
+      },
+      "connections": [
+        "central_ring_n",
+        "n_path_2",
+        "plain_north_1"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "ice",
+      "spawnTable": "ice_lv2",
+      "refreshMinutes": 5
+    },
+    "n_path_2": {
+      "id": "n_path_2",
+      "name": "冰原南缘",
+      "type": "wild",
+      "pos": {
+        "x": 54,
+        "y": 36
+      },
+      "connections": [
+        "n_path_1",
+        "n_path_3",
+        "n_ice_lake",
+        "cloud_valley",
+        "extra_4"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "ice",
+      "spawnTable": "ice_lv2",
+      "refreshMinutes": 5
+    },
+    "n_path_3": {
+      "id": "n_path_3",
+      "name": "风雪径",
+      "type": "wild",
+      "pos": {
+        "x": 56,
+        "y": 32
+      },
+      "connections": [
+        "n_path_2",
+        "n_path_4"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "ice",
+      "spawnTable": "ice_lv3",
+      "refreshMinutes": 10
+    },
+    "n_path_4": {
+      "id": "n_path_4",
+      "name": "寒风崖",
+      "type": "wild",
+      "pos": {
+        "x": 52,
+        "y": 30
+      },
+      "connections": [
+        "n_path_3",
+        "bingji_gate"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "ice",
+      "spawnTable": "ice_lv3",
+      "refreshMinutes": 10
+    },
+    "n_ice_lake": {
+      "id": "n_ice_lake",
+      "name": "冰湖",
+      "type": "wild",
+      "pos": {
+        "x": 58,
+        "y": 34
+      },
+      "connections": [
+        "n_path_2",
+        "n_frozen_tree",
+        "extra_4"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "ice",
+      "spawnTable": "ice_lv2",
+      "refreshMinutes": 5
+    },
+    "n_frozen_tree": {
+      "id": "n_frozen_tree",
+      "name": "冰树林",
+      "type": "wild",
+      "pos": {
+        "x": 58,
+        "y": 38
+      },
+      "connections": [
+        "n_ice_lake",
+        "frost_forest"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "ice",
+      "spawnTable": "ice_lv3",
+      "refreshMinutes": 10
+    },
+    "nw_path_1": {
+      "id": "nw_path_1",
+      "name": "西北径",
+      "type": "wild",
+      "pos": {
+        "x": 42,
+        "y": 36
+      },
+      "connections": [
+        "north_ridge_1",
+        "nw_path_2",
+        "nw_ore_field",
+        "trail_3"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "metal",
+      "spawnTable": "metal_lv2",
+      "refreshMinutes": 5
+    },
+    "nw_path_2": {
+      "id": "nw_path_2",
+      "name": "剑霜径",
+      "type": "wild",
+      "pos": {
+        "x": 44,
+        "y": 32
+      },
+      "connections": [
+        "nw_path_1",
+        "nw_path_3"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "ice",
+      "spawnTable": "ice_lv3",
+      "refreshMinutes": 10
+    },
+    "nw_path_3": {
+      "id": "nw_path_3",
+      "name": "冰剑峡",
+      "type": "wild",
+      "pos": {
+        "x": 46,
+        "y": 28
+      },
+      "connections": [
+        "nw_path_2",
+        "snowfield_outer"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "ice",
+      "spawnTable": "ice_lv4",
+      "refreshMinutes": 10
+    },
+    "nw_ore_field": {
+      "id": "nw_ore_field",
+      "name": "寒铁矿",
+      "type": "wild",
+      "pos": {
+        "x": 40,
+        "y": 34
+      },
+      "connections": [
+        "nw_path_1",
+        "trial_stone_wild"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "metal",
+      "spawnTable": "metal_lv3",
+      "refreshMinutes": 10
+    },
+    "e_path_1": {
+      "id": "e_path_1",
+      "name": "东行径",
+      "type": "wild",
+      "pos": {
+        "x": 58,
+        "y": 52
+      },
+      "connections": [
+        "central_ring_e",
+        "e_path_2",
+        "e_lake_1",
+        "e_spring",
+        "plain_east_2",
+        "plain_deep_e"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 5
+    },
+    "e_path_2": {
+      "id": "e_path_2",
+      "name": "东部平原",
+      "type": "wild",
+      "pos": {
+        "x": 60,
+        "y": 54
+      },
+      "connections": [
+        "e_path_1",
+        "e_path_3",
+        "e_cliff_1"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 5
+    },
+    "e_path_3": {
+      "id": "e_path_3",
+      "name": "东岭",
+      "type": "wild",
+      "pos": {
+        "x": 62,
+        "y": 52
+      },
+      "connections": [
+        "e_path_2",
+        "e_path_4",
+        "e_mine_1",
+        "e_grave_1",
+        "e_forest_2"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv3",
+      "refreshMinutes": 10
+    },
+    "e_path_4": {
+      "id": "e_path_4",
+      "name": "东南丘陵",
+      "type": "wild",
+      "pos": {
+        "x": 62,
+        "y": 56
+      },
+      "connections": [
+        "e_path_3",
+        "e_path_5",
+        "e_lake_2"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "forest",
+      "spawnTable": "forest_lv3",
+      "refreshMinutes": 10
+    },
+    "e_path_5": {
+      "id": "e_path_5",
+      "name": "毒沼北缘",
+      "type": "wild",
+      "pos": {
+        "x": 64,
+        "y": 58
+      },
+      "connections": [
+        "e_path_4",
+        "wandu_gate",
+        "e_grave_2",
+        "cross_se_1"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "swamp",
+      "spawnTable": "swamp_lv3",
+      "refreshMinutes": 10
+    },
+    "e_mine_1": {
+      "id": "e_mine_1",
+      "name": "东矿场",
+      "type": "wild",
+      "pos": {
+        "x": 66,
+        "y": 52
+      },
+      "connections": [
+        "e_path_3",
+        "e_mine_2"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "metal",
+      "spawnTable": "metal_lv4",
+      "refreshMinutes": 10
+    },
+    "e_mine_2": {
+      "id": "e_mine_2",
+      "name": "深处矿脉",
+      "type": "wild",
+      "pos": {
+        "x": 68,
+        "y": 54
+      },
+      "connections": [
+        "e_mine_1",
+        "e_cliff_2"
+      ],
+      "enterable": true,
+      "level": 5,
+      "biome": "metal",
+      "spawnTable": "metal_lv5",
+      "refreshMinutes": 20
+    },
+    "e_lake_1": {
+      "id": "e_lake_1",
+      "name": "东照湖",
+      "type": "wild",
+      "pos": {
+        "x": 58,
+        "y": 56
+      },
+      "connections": [
+        "e_path_1",
+        "e_lake_2"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 5
+    },
+    "e_lake_2": {
+      "id": "e_lake_2",
+      "name": "碧波潭",
+      "type": "wild",
+      "pos": {
+        "x": 60,
+        "y": 58
+      },
+      "connections": [
+        "e_lake_1",
+        "e_path_4",
+        "trail_5"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 10
+    },
+    "e_grave_1": {
+      "id": "e_grave_1",
+      "name": "古战场",
+      "type": "wild",
+      "pos": {
+        "x": 64,
+        "y": 56
+      },
+      "connections": [
+        "e_path_3",
+        "e_grave_2",
+        "extra_6",
+        "final_7"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 10
+    },
+    "e_grave_2": {
+      "id": "e_grave_2",
+      "name": "古战场深处",
+      "type": "wild",
+      "pos": {
+        "x": 66,
+        "y": 58
+      },
+      "connections": [
+        "e_grave_1",
+        "e_path_5",
+        "final_8"
+      ],
+      "enterable": true,
+      "level": 5,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 20
+    },
+    "e_cliff_1": {
+      "id": "e_cliff_1",
+      "name": "东崖",
+      "type": "wild",
+      "pos": {
+        "x": 68,
+        "y": 50
+      },
+      "connections": [
+        "e_path_2",
+        "e_cliff_2"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv4",
+      "refreshMinutes": 10
+    },
+    "e_cliff_2": {
+      "id": "e_cliff_2",
+      "name": "东崖顶",
+      "type": "wild",
+      "pos": {
+        "x": 70,
+        "y": 48
+      },
+      "connections": [
+        "e_cliff_1",
+        "e_mine_2",
+        "hidden_cloud_palace"
+      ],
+      "enterable": true,
+      "level": 5,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv5",
+      "refreshMinutes": 20
+    },
+    "e_spring": {
+      "id": "e_spring",
+      "name": "灵泉东",
+      "type": "wild",
+      "pos": {
+        "x": 58,
+        "y": 48
+      },
+      "connections": [
+        "e_path_1",
+        "e_forest_1",
+        "trail_2"
+      ],
+      "enterable": true,
+      "level": 1,
+      "biome": "spring",
+      "spawnTable": "spring_lv1",
+      "refreshMinutes": 5
+    },
+    "e_forest_1": {
+      "id": "e_forest_1",
+      "name": "东密林",
+      "type": "wild",
+      "pos": {
+        "x": 60,
+        "y": 48
+      },
+      "connections": [
+        "e_spring",
+        "e_forest_2",
+        "cloud_steps",
+        "plain_north_2",
+        "cross_ne_1"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "forest",
+      "spawnTable": "forest_lv3",
+      "refreshMinutes": 10
+    },
+    "e_forest_2": {
+      "id": "e_forest_2",
+      "name": "东密林深处",
+      "type": "wild",
+      "pos": {
+        "x": 62,
+        "y": 48
+      },
+      "connections": [
+        "e_forest_1",
+        "cloud_ridge",
+        "e_path_3"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "forest",
+      "spawnTable": "forest_lv4",
+      "refreshMinutes": 10
+    },
+    "hidden_ancient_tomb": {
+      "id": "hidden_ancient_tomb",
+      "name": "古墓",
+      "type": "wild",
+      "pos": {
+        "x": 42,
+        "y": 54
+      },
+      "connections": [
+        "west_lake"
+      ],
+      "enterable": true,
+      "level": 6,
+      "biome": "cave",
+      "spawnTable": "cave_lv5",
+      "refreshMinutes": 20,
+      "secret": true
+    },
+    "hidden_waterfall": {
+      "id": "hidden_waterfall",
+      "name": "瀑布洞",
+      "type": "wild",
+      "pos": {
+        "x": 48,
+        "y": 60
+      },
+      "connections": [
+        "south_path_2"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "forest",
+      "spawnTable": "forest_lv4",
+      "refreshMinutes": 10,
+      "secret": true
+    },
+    "hidden_crystal_cave": {
+      "id": "hidden_crystal_cave",
+      "name": "水晶洞",
+      "type": "wild",
+      "pos": {
+        "x": 42,
+        "y": 20
+      },
+      "connections": [
+        "frozen_lake"
+      ],
+      "enterable": true,
+      "level": 6,
+      "biome": "ice",
+      "spawnTable": "ice_lv6",
+      "refreshMinutes": 20,
+      "secret": true
+    },
+    "hidden_lava_tube": {
+      "id": "hidden_lava_tube",
+      "name": "熔岩管道",
+      "type": "wild",
+      "pos": {
+        "x": 56,
+        "y": 72
+      },
+      "connections": [
+        "ember_cave",
+        "cross_s_3"
+      ],
+      "enterable": true,
+      "level": 6,
+      "biome": "desert",
+      "spawnTable": "desert_lv6",
+      "refreshMinutes": 20,
+      "secret": true
+    },
+    "hidden_poison_garden": {
+      "id": "hidden_poison_garden",
+      "name": "毒药园",
+      "type": "wild",
+      "pos": {
+        "x": 68,
+        "y": 62
+      },
+      "connections": [
+        "toxic_river",
+        "cross_se_3"
+      ],
+      "enterable": true,
+      "level": 5,
+      "biome": "swamp",
+      "spawnTable": "swamp_lv5",
+      "refreshMinutes": 20,
+      "secret": true
+    },
+    "hidden_sword_grave": {
+      "id": "hidden_sword_grave",
+      "name": "剑冢古墓",
+      "type": "wild",
+      "pos": {
+        "x": 28,
+        "y": 42
+      },
+      "connections": [
+        "sword_tomb_deep",
+        "final_15"
+      ],
+      "enterable": true,
+      "level": 6,
+      "biome": "metal",
+      "spawnTable": "metal_lv6",
+      "refreshMinutes": 20,
+      "secret": true
+    },
+    "hidden_tree_hollow": {
+      "id": "hidden_tree_hollow",
+      "name": "千年树洞",
+      "type": "wild",
+      "pos": {
+        "x": 28,
+        "y": 62
+      },
+      "connections": [
+        "forest_deep",
+        "cross_sw_3"
+      ],
+      "enterable": true,
+      "level": 5,
+      "biome": "forest",
+      "spawnTable": "forest_lv5",
+      "refreshMinutes": 20,
+      "secret": true
+    },
+    "hidden_snow_temple": {
+      "id": "hidden_snow_temple",
+      "name": "雪原神殿",
+      "type": "wild",
+      "pos": {
+        "x": 40,
+        "y": 10
+      },
+      "connections": [
+        "snow_peak",
+        "cross_n_3"
+      ],
+      "enterable": true,
+      "level": 7,
+      "biome": "ice",
+      "spawnTable": "ice_lv7",
+      "refreshMinutes": 30,
+      "secret": true
+    },
+    "hidden_volcano_shrine": {
+      "id": "hidden_volcano_shrine",
+      "name": "火山神龛",
+      "type": "wild",
+      "pos": {
+        "x": 58,
+        "y": 72
+      },
+      "connections": [
+        "volcano_crater"
+      ],
+      "enterable": true,
+      "level": 7,
+      "biome": "desert",
+      "spawnTable": "desert_lv7",
+      "refreshMinutes": 30,
+      "secret": true
+    },
+    "hidden_cloud_palace": {
+      "id": "hidden_cloud_palace",
+      "name": "云宫",
+      "type": "wild",
+      "pos": {
+        "x": 68,
+        "y": 40
+      },
+      "connections": [
+        "e_cliff_2",
+        "final_16"
+      ],
+      "enterable": true,
+      "level": 7,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv7",
+      "refreshMinutes": 30,
+      "secret": true
+    },
+    "plain_north_1": {
+      "id": "plain_north_1",
+      "name": "北原小径",
+      "type": "wild",
+      "pos": {
+        "x": 48,
+        "y": 42
+      },
+      "connections": [
+        "central_ring_n",
+        "plain_west_1",
+        "n_path_1",
+        "plain_deep_n",
+        "extra_22"
+      ],
+      "enterable": true,
+      "level": 1,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 5
+    },
+    "plain_north_2": {
+      "id": "plain_north_2",
+      "name": "北原",
+      "type": "wild",
+      "pos": {
+        "x": 52,
+        "y": 42
+      },
+      "connections": [
+        "central_ring_n",
+        "plain_east_1",
+        "e_forest_1",
+        "plain_deep_n",
+        "extra_19"
+      ],
+      "enterable": true,
+      "level": 1,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 5
+    },
+    "plain_south_1": {
+      "id": "plain_south_1",
+      "name": "南原小径",
+      "type": "wild",
+      "pos": {
+        "x": 48,
+        "y": 58
+      },
+      "connections": [
+        "central_ring_s",
+        "plain_west_2",
+        "south_path_1",
+        "plain_deep_s",
+        "extra_24"
+      ],
+      "enterable": true,
+      "level": 1,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 5
+    },
+    "plain_south_2": {
+      "id": "plain_south_2",
+      "name": "南原",
+      "type": "wild",
+      "pos": {
+        "x": 52,
+        "y": 58
+      },
+      "connections": [
+        "central_ring_s",
+        "plain_east_2",
+        "se_path_1",
+        "plain_deep_s",
+        "extra_20",
+        "extra_23"
+      ],
+      "enterable": true,
+      "level": 1,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 5
+    },
+    "plain_east_1": {
+      "id": "plain_east_1",
+      "name": "东原小径",
+      "type": "wild",
+      "pos": {
+        "x": 54,
+        "y": 48
+      },
+      "connections": [
+        "central_ring_e",
+        "plain_north_2",
+        "plain_deep_e",
+        "trail_2"
+      ],
+      "enterable": true,
+      "level": 1,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 5
+    },
+    "plain_east_2": {
+      "id": "plain_east_2",
+      "name": "东原",
+      "type": "wild",
+      "pos": {
+        "x": 54,
+        "y": 52
+      },
+      "connections": [
+        "central_ring_e",
+        "plain_south_2",
+        "e_path_1",
+        "plain_deep_e",
+        "trail_5"
+      ],
+      "enterable": true,
+      "level": 1,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 5
+    },
+    "plain_west_1": {
+      "id": "plain_west_1",
+      "name": "西原小径",
+      "type": "wild",
+      "pos": {
+        "x": 46,
+        "y": 48
+      },
+      "connections": [
+        "central_ring_w",
+        "plain_north_1",
+        "west_path_1",
+        "plain_deep_w",
+        "trail_1"
+      ],
+      "enterable": true,
+      "level": 1,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 5
+    },
+    "plain_west_2": {
+      "id": "plain_west_2",
+      "name": "西原",
+      "type": "wild",
+      "pos": {
+        "x": 46,
+        "y": 52
+      },
+      "connections": [
+        "central_ring_w",
+        "plain_south_1",
+        "plain_deep_w",
+        "trail_4",
+        "extra_7"
+      ],
+      "enterable": true,
+      "level": 1,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 5
+    },
+    "aoyun_outer_1": {
+      "id": "aoyun_outer_1",
+      "name": "青云山脚",
+      "type": "wild",
+      "pos": {
+        "x": 64,
+        "y": 40
+      },
+      "connections": [
+        "cloud_steps",
+        "aoyun_outer_2"
+      ],
+      "enterable": true,
+      "level": 1,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv1",
+      "refreshMinutes": 5
+    },
+    "aoyun_outer_2": {
+      "id": "aoyun_outer_2",
+      "name": "青云后山",
+      "type": "wild",
+      "pos": {
+        "x": 66,
+        "y": 40
+      },
+      "connections": [
+        "aoyun_outer_1",
+        "windy_peak",
+        "cross_ne_3",
+        "final_10"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv2",
+      "refreshMinutes": 5
+    },
+    "wanjian_outer_1": {
+      "id": "wanjian_outer_1",
+      "name": "剑崖下",
+      "type": "wild",
+      "pos": {
+        "x": 36,
+        "y": 40
+      },
+      "connections": [
+        "sword_cliff_path",
+        "wanjian_outer_2"
+      ],
+      "enterable": true,
+      "level": 1,
+      "biome": "metal",
+      "spawnTable": "metal_lv1",
+      "refreshMinutes": 5
+    },
+    "wanjian_outer_2": {
+      "id": "wanjian_outer_2",
+      "name": "剑崖后",
+      "type": "wild",
+      "pos": {
+        "x": 34,
+        "y": 42
+      },
+      "connections": [
+        "wanjian_outer_1",
+        "sword_tomb_outer",
+        "cross_nw_3"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "metal",
+      "spawnTable": "metal_lv2",
+      "refreshMinutes": 5
+    },
+    "lingmu_outer_1": {
+      "id": "lingmu_outer_1",
+      "name": "密林入口",
+      "type": "wild",
+      "pos": {
+        "x": 40,
+        "y": 64
+      },
+      "connections": [
+        "bamboo_trail",
+        "lingmu_outer_2"
+      ],
+      "enterable": true,
+      "level": 1,
+      "biome": "forest",
+      "spawnTable": "forest_lv1",
+      "refreshMinutes": 5
+    },
+    "lingmu_outer_2": {
+      "id": "lingmu_outer_2",
+      "name": "密林边缘",
+      "type": "wild",
+      "pos": {
+        "x": 42,
+        "y": 66
+      },
+      "connections": [
+        "lingmu_outer_1",
+        "vine_forest"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "forest",
+      "spawnTable": "forest_lv2",
+      "refreshMinutes": 5
+    },
+    "huolian_outer_1": {
+      "id": "huolian_outer_1",
+      "name": "火山脚",
+      "type": "wild",
+      "pos": {
+        "x": 52,
+        "y": 64
+      },
+      "connections": [
+        "scorching_waste",
+        "huolian_outer_2"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "desert",
+      "spawnTable": "desert_lv2",
+      "refreshMinutes": 5
+    },
+    "huolian_outer_2": {
+      "id": "huolian_outer_2",
+      "name": "火山脚南",
+      "type": "wild",
+      "pos": {
+        "x": 54,
+        "y": 66
+      },
+      "connections": [
+        "huolian_outer_1",
+        "fire_pond"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "desert",
+      "spawnTable": "desert_lv3",
+      "refreshMinutes": 10
+    },
+    "bingji_outer_1": {
+      "id": "bingji_outer_1",
+      "name": "冰原入口",
+      "type": "wild",
+      "pos": {
+        "x": 48,
+        "y": 22
+      },
+      "connections": [
+        "ice_cliff_path",
+        "frozen_lake",
+        "extra_9"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "ice",
+      "spawnTable": "ice_lv2",
+      "refreshMinutes": 5
+    },
+    "bingji_outer_2": {
+      "id": "bingji_outer_2",
+      "name": "冰原东",
+      "type": "wild",
+      "pos": {
+        "x": 54,
+        "y": 22
+      },
+      "connections": [
+        "frost_forest",
+        "aurora_plain"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "ice",
+      "spawnTable": "ice_lv2",
+      "refreshMinutes": 5
+    },
+    "wandu_outer_1": {
+      "id": "wandu_outer_1",
+      "name": "毒沼边",
+      "type": "wild",
+      "pos": {
+        "x": 64,
+        "y": 64
+      },
+      "connections": [
+        "poison_swamp",
+        "wandu_outer_2"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "swamp",
+      "spawnTable": "swamp_lv2",
+      "refreshMinutes": 5
+    },
+    "wandu_outer_2": {
+      "id": "wandu_outer_2",
+      "name": "毒沼南",
+      "type": "wild",
+      "pos": {
+        "x": 64,
+        "y": 66
+      },
+      "connections": [
+        "wandu_outer_1",
+        "ten_thousand_bugs"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "swamp",
+      "spawnTable": "swamp_lv3",
+      "refreshMinutes": 10
+    },
+    "plain_deep_n": {
+      "id": "plain_deep_n",
+      "name": "北原深处",
+      "type": "wild",
+      "pos": {
+        "x": 50,
+        "y": 38
+      },
+      "connections": [
+        "plain_north_1",
+        "plain_north_2",
+        "central_ring_n",
+        "north_pass",
+        "extra_11",
+        "extra_12"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 5
+    },
+    "plain_deep_s": {
+      "id": "plain_deep_s",
+      "name": "南原深处",
+      "type": "wild",
+      "pos": {
+        "x": 50,
+        "y": 62
+      },
+      "connections": [
+        "plain_south_1",
+        "plain_south_2",
+        "central_ring_s",
+        "south_path_3",
+        "extra_13",
+        "extra_14"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 5
+    },
+    "plain_deep_e": {
+      "id": "plain_deep_e",
+      "name": "东原深处",
+      "type": "wild",
+      "pos": {
+        "x": 60,
+        "y": 50
+      },
+      "connections": [
+        "plain_east_1",
+        "plain_east_2",
+        "central_ring_e",
+        "e_path_1",
+        "extra_16",
+        "extra_18"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 5
+    },
+    "plain_deep_w": {
+      "id": "plain_deep_w",
+      "name": "西原深处",
+      "type": "wild",
+      "pos": {
+        "x": 40,
+        "y": 50
+      },
+      "connections": [
+        "plain_west_1",
+        "plain_west_2",
+        "central_ring_w",
+        "west_path_1",
+        "extra_15",
+        "extra_17"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 5
+    },
+    "cross_ne_1": {
+      "id": "cross_ne_1",
+      "name": "东北径",
+      "type": "wild",
+      "pos": {
+        "x": 58,
+        "y": 42
+      },
+      "connections": [
+        "e_forest_1",
+        "cross_ne_2",
+        "extra_3",
+        "extra_8",
+        "extra_21"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv3",
+      "refreshMinutes": 10
+    },
+    "cross_ne_2": {
+      "id": "cross_ne_2",
+      "name": "东北山道",
+      "type": "wild",
+      "pos": {
+        "x": 60,
+        "y": 44
+      },
+      "connections": [
+        "cross_ne_1",
+        "cross_ne_3"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv4",
+      "refreshMinutes": 10
+    },
+    "cross_ne_3": {
+      "id": "cross_ne_3",
+      "name": "云海东缘",
+      "type": "wild",
+      "pos": {
+        "x": 64,
+        "y": 44
+      },
+      "connections": [
+        "cross_ne_2",
+        "lightning_lake",
+        "aoyun_outer_2"
+      ],
+      "enterable": true,
+      "level": 5,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv5",
+      "refreshMinutes": 20
+    },
+    "cross_nw_1": {
+      "id": "cross_nw_1",
+      "name": "西北径",
+      "type": "wild",
+      "pos": {
+        "x": 38,
+        "y": 42
+      },
+      "connections": [
+        "west_ruins",
+        "cross_nw_2"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "metal",
+      "spawnTable": "metal_lv3",
+      "refreshMinutes": 10
+    },
+    "cross_nw_2": {
+      "id": "cross_nw_2",
+      "name": "剑铁径",
+      "type": "wild",
+      "pos": {
+        "x": 36,
+        "y": 44
+      },
+      "connections": [
+        "cross_nw_1",
+        "cross_nw_3"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "metal",
+      "spawnTable": "metal_lv4",
+      "refreshMinutes": 10
+    },
+    "cross_nw_3": {
+      "id": "cross_nw_3",
+      "name": "寒铁谷",
+      "type": "wild",
+      "pos": {
+        "x": 34,
+        "y": 46
+      },
+      "connections": [
+        "cross_nw_2",
+        "metal_vein",
+        "wanjian_outer_2"
+      ],
+      "enterable": true,
+      "level": 5,
+      "biome": "metal",
+      "spawnTable": "metal_lv5",
+      "refreshMinutes": 20
+    },
+    "cross_sw_1": {
+      "id": "cross_sw_1",
+      "name": "西南径",
+      "type": "wild",
+      "pos": {
+        "x": 34,
+        "y": 58
+      },
+      "connections": [
+        "west_path_4",
+        "cross_sw_2"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "forest",
+      "spawnTable": "forest_lv3",
+      "refreshMinutes": 10
+    },
+    "cross_sw_2": {
+      "id": "cross_sw_2",
+      "name": "林药径",
+      "type": "wild",
+      "pos": {
+        "x": 32,
+        "y": 60
+      },
+      "connections": [
+        "cross_sw_1",
+        "cross_sw_3",
+        "final_9"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "forest",
+      "spawnTable": "forest_lv4",
+      "refreshMinutes": 10
+    },
+    "cross_sw_3": {
+      "id": "cross_sw_3",
+      "name": "古木径",
+      "type": "wild",
+      "pos": {
+        "x": 30,
+        "y": 64
+      },
+      "connections": [
+        "cross_sw_2",
+        "hidden_tree_hollow",
+        "forest_outer"
+      ],
+      "enterable": true,
+      "level": 5,
+      "biome": "forest",
+      "spawnTable": "forest_lv5",
+      "refreshMinutes": 20
+    },
+    "cross_se_1": {
+      "id": "cross_se_1",
+      "name": "东南径",
+      "type": "wild",
+      "pos": {
+        "x": 66,
+        "y": 62
+      },
+      "connections": [
+        "e_path_5",
+        "cross_se_2"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "swamp",
+      "spawnTable": "swamp_lv4",
+      "refreshMinutes": 10
+    },
+    "cross_se_2": {
+      "id": "cross_se_2",
+      "name": "毒雾南道",
+      "type": "wild",
+      "pos": {
+        "x": 68,
+        "y": 64
+      },
+      "connections": [
+        "cross_se_1",
+        "cross_se_3"
+      ],
+      "enterable": true,
+      "level": 5,
+      "biome": "swamp",
+      "spawnTable": "swamp_lv5",
+      "refreshMinutes": 20
+    },
+    "cross_se_3": {
+      "id": "cross_se_3",
+      "name": "瘴气深谷",
+      "type": "wild",
+      "pos": {
+        "x": 70,
+        "y": 66
+      },
+      "connections": [
+        "cross_se_2",
+        "insect_mother",
+        "hidden_poison_garden",
+        "final_13"
+      ],
+      "enterable": true,
+      "level": 6,
+      "biome": "swamp",
+      "spawnTable": "swamp_lv6",
+      "refreshMinutes": 20
+    },
+    "cross_s_1": {
+      "id": "cross_s_1",
+      "name": "正南径",
+      "type": "wild",
+      "pos": {
+        "x": 52,
+        "y": 68
+      },
+      "connections": [
+        "ember_cave",
+        "cross_s_2",
+        "final_5"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "desert",
+      "spawnTable": "desert_lv4",
+      "refreshMinutes": 10
+    },
+    "cross_s_2": {
+      "id": "cross_s_2",
+      "name": "火山南道",
+      "type": "wild",
+      "pos": {
+        "x": 54,
+        "y": 70
+      },
+      "connections": [
+        "cross_s_1",
+        "cross_s_3"
+      ],
+      "enterable": true,
+      "level": 5,
+      "biome": "desert",
+      "spawnTable": "desert_lv5",
+      "refreshMinutes": 20
+    },
+    "cross_s_3": {
+      "id": "cross_s_3",
+      "name": "熔岩南缘",
+      "type": "wild",
+      "pos": {
+        "x": 50,
+        "y": 72
+      },
+      "connections": [
+        "cross_s_2",
+        "lava_core",
+        "hidden_lava_tube",
+        "final_12"
+      ],
+      "enterable": true,
+      "level": 6,
+      "biome": "desert",
+      "spawnTable": "desert_lv6",
+      "refreshMinutes": 20
+    },
+    "cross_n_1": {
+      "id": "cross_n_1",
+      "name": "正北径",
+      "type": "wild",
+      "pos": {
+        "x": 48,
+        "y": 18
+      },
+      "connections": [
+        "ice_cave_mid",
+        "cross_n_2"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "ice",
+      "spawnTable": "ice_lv4",
+      "refreshMinutes": 10
+    },
+    "cross_n_2": {
+      "id": "cross_n_2",
+      "name": "冰川北道",
+      "type": "wild",
+      "pos": {
+        "x": 46,
+        "y": 16
+      },
+      "connections": [
+        "cross_n_1",
+        "cross_n_3",
+        "final_11"
+      ],
+      "enterable": true,
+      "level": 5,
+      "biome": "ice",
+      "spawnTable": "ice_lv5",
+      "refreshMinutes": 20
+    },
+    "cross_n_3": {
+      "id": "cross_n_3",
+      "name": "冰原北缘",
+      "type": "wild",
+      "pos": {
+        "x": 50,
+        "y": 12
+      },
+      "connections": [
+        "cross_n_2",
+        "cold_abyss",
+        "hidden_snow_temple"
+      ],
+      "enterable": true,
+      "level": 6,
+      "biome": "ice",
+      "spawnTable": "ice_lv6",
+      "refreshMinutes": 20
+    },
+    "secret_void_1": {
+      "id": "secret_void_1",
+      "name": "虚空裂缝",
+      "type": "wild",
+      "pos": {
+        "x": 26,
+        "y": 50
+      },
+      "connections": [
+        "hidden_realm",
+        "secret_void_2"
+      ],
+      "enterable": true,
+      "level": 7,
+      "biome": "void",
+      "spawnTable": "void_lv8",
+      "refreshMinutes": 30
+    },
+    "secret_void_2": {
+      "id": "secret_void_2",
+      "name": "虚空深处",
+      "type": "wild",
+      "pos": {
+        "x": 24,
+        "y": 48
+      },
+      "connections": [
+        "secret_void_1"
+      ],
+      "enterable": true,
+      "level": 8,
+      "biome": "void",
+      "spawnTable": "void_lv8",
+      "refreshMinutes": 30
+    },
+    "secret_island_1": {
+      "id": "secret_island_1",
+      "name": "仙岛海滩",
+      "type": "wild",
+      "pos": {
+        "x": 72,
+        "y": 52
+      },
+      "connections": [
+        "hidden_island",
+        "secret_island_2"
+      ],
+      "enterable": true,
+      "level": 6,
+      "biome": "island",
+      "spawnTable": "island_lv7",
+      "refreshMinutes": 20
+    },
+    "secret_island_2": {
+      "id": "secret_island_2",
+      "name": "仙岛丛林",
+      "type": "wild",
+      "pos": {
+        "x": 74,
+        "y": 50
+      },
+      "connections": [
+        "secret_island_1"
+      ],
+      "enterable": true,
+      "level": 7,
+      "biome": "island",
+      "spawnTable": "island_lv7",
+      "refreshMinutes": 30
+    },
+    "secret_dragon_1": {
+      "id": "secret_dragon_1",
+      "name": "龙穴入口",
+      "type": "wild",
+      "pos": {
+        "x": 58,
+        "y": 12
+      },
+      "connections": [
+        "hidden_dragon"
+      ],
+      "enterable": true,
+      "level": 7,
+      "biome": "dragon",
+      "spawnTable": "dragon_lv8",
+      "refreshMinutes": 30
+    },
+    "trail_1": {
+      "id": "trail_1",
+      "name": "幽静小径",
+      "type": "wild",
+      "pos": {
+        "x": 42,
+        "y": 46
+      },
+      "connections": [
+        "plain_west_1",
+        "west_path_1",
+        "extra_1"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "forest",
+      "spawnTable": "forest_lv2",
+      "refreshMinutes": 5
+    },
+    "trail_2": {
+      "id": "trail_2",
+      "name": "荒废小道",
+      "type": "wild",
+      "pos": {
+        "x": 58,
+        "y": 46
+      },
+      "connections": [
+        "plain_east_1",
+        "e_spring"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 5
+    },
+    "trail_3": {
+      "id": "trail_3",
+      "name": "隐秘山道",
+      "type": "wild",
+      "pos": {
+        "x": 42,
+        "y": 40
+      },
+      "connections": [
+        "nw_path_1",
+        "north_ridge_1"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv3",
+      "refreshMinutes": 10
+    },
+    "trail_4": {
+      "id": "trail_4",
+      "name": "林间小路",
+      "type": "wild",
+      "pos": {
+        "x": 42,
+        "y": 58
+      },
+      "connections": [
+        "plain_west_2",
+        "south_path_1",
+        "extra_2"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "forest",
+      "spawnTable": "forest_lv2",
+      "refreshMinutes": 5
+    },
+    "trail_5": {
+      "id": "trail_5",
+      "name": "溪边小径",
+      "type": "wild",
+      "pos": {
+        "x": 58,
+        "y": 58
+      },
+      "connections": [
+        "plain_east_2",
+        "e_lake_2"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 5
+    },
+    "extra_1": {
+      "id": "extra_1",
+      "name": "荒原",
+      "type": "wild",
+      "pos": {
+        "x": 40,
+        "y": 44
+      },
+      "connections": [
+        "trail_1",
+        "west_ruins",
+        "extra_15"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 10
+    },
+    "extra_2": {
+      "id": "extra_2",
+      "name": "乱石地",
+      "type": "wild",
+      "pos": {
+        "x": 40,
+        "y": 56
+      },
+      "connections": [
+        "trail_4",
+        "south_stream",
+        "extra_17"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "metal",
+      "spawnTable": "metal_lv3",
+      "refreshMinutes": 10
+    },
+    "extra_3": {
+      "id": "extra_3",
+      "name": "枯木林",
+      "type": "wild",
+      "pos": {
+        "x": 60,
+        "y": 42
+      },
+      "connections": [
+        "cross_ne_1",
+        "cloud_steps"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "forest",
+      "spawnTable": "forest_lv3",
+      "refreshMinutes": 10
+    },
+    "extra_4": {
+      "id": "extra_4",
+      "name": "寒风原",
+      "type": "wild",
+      "pos": {
+        "x": 56,
+        "y": 36
+      },
+      "connections": [
+        "n_path_2",
+        "n_ice_lake"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "ice",
+      "spawnTable": "ice_lv3",
+      "refreshMinutes": 10
+    },
+    "extra_5": {
+      "id": "extra_5",
+      "name": "热土",
+      "type": "wild",
+      "pos": {
+        "x": 56,
+        "y": 64
+      },
+      "connections": [
+        "se_oasis",
+        "rotten_wood"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "desert",
+      "spawnTable": "desert_lv3",
+      "refreshMinutes": 10
+    },
+    "extra_6": {
+      "id": "extra_6",
+      "name": "毒草丛",
+      "type": "wild",
+      "pos": {
+        "x": 66,
+        "y": 56
+      },
+      "connections": [
+        "e_grave_1",
+        "spider_web",
+        "extra_23"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "swamp",
+      "spawnTable": "swamp_lv3",
+      "refreshMinutes": 10
+    },
+    "extra_7": {
+      "id": "extra_7",
+      "name": "幽谷东",
+      "type": "wild",
+      "pos": {
+        "x": 44,
+        "y": 56
+      },
+      "connections": [
+        "plain_west_2",
+        "south_meadow"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "forest",
+      "spawnTable": "forest_lv3",
+      "refreshMinutes": 10
+    },
+    "extra_8": {
+      "id": "extra_8",
+      "name": "荒山东",
+      "type": "wild",
+      "pos": {
+        "x": 58,
+        "y": 40
+      },
+      "connections": [
+        "cross_ne_1",
+        "cloud_ridge",
+        "extra_21"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv4",
+      "refreshMinutes": 10
+    },
+    "extra_9": {
+      "id": "extra_9",
+      "name": "冰原西",
+      "type": "wild",
+      "pos": {
+        "x": 42,
+        "y": 22
+      },
+      "connections": [
+        "bingji_outer_1",
+        "frozen_lake",
+        "final_17"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "ice",
+      "spawnTable": "ice_lv3",
+      "refreshMinutes": 10
+    },
+    "extra_10": {
+      "id": "extra_10",
+      "name": "沙原西",
+      "type": "wild",
+      "pos": {
+        "x": 44,
+        "y": 64
+      },
+      "connections": [
+        "south_path_2",
+        "earth_fire_room_wild"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "desert",
+      "spawnTable": "desert_lv3",
+      "refreshMinutes": 10
+    },
+    "extra_11": {
+      "id": "extra_11",
+      "name": "灵气泉",
+      "type": "wild",
+      "pos": {
+        "x": 52,
+        "y": 46
+      },
+      "connections": [
+        "plain_deep_n",
+        "extra_12",
+        "extra_19"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "spring",
+      "spawnTable": "spring_lv1",
+      "refreshMinutes": 5
+    },
+    "extra_12": {
+      "id": "extra_12",
+      "name": "古碑",
+      "type": "wild",
+      "pos": {
+        "x": 48,
+        "y": 46
+      },
+      "connections": [
+        "plain_deep_n",
+        "extra_11"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 10
+    },
+    "extra_13": {
+      "id": "extra_13",
+      "name": "断桥",
+      "type": "wild",
+      "pos": {
+        "x": 52,
+        "y": 54
+      },
+      "connections": [
+        "plain_deep_s",
+        "extra_14",
+        "extra_20"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 5
+    },
+    "extra_14": {
+      "id": "extra_14",
+      "name": "废墟",
+      "type": "wild",
+      "pos": {
+        "x": 48,
+        "y": 54
+      },
+      "connections": [
+        "plain_deep_s",
+        "extra_13"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 10
+    },
+    "extra_15": {
+      "id": "extra_15",
+      "name": "小庙",
+      "type": "wild",
+      "pos": {
+        "x": 44,
+        "y": 42
+      },
+      "connections": [
+        "plain_deep_w",
+        "extra_22",
+        "extra_1"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 10
+    },
+    "extra_16": {
+      "id": "extra_16",
+      "name": "古井",
+      "type": "wild",
+      "pos": {
+        "x": 56,
+        "y": 46
+      },
+      "connections": [
+        "plain_deep_e",
+        "extra_18"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 10
+    },
+    "extra_17": {
+      "id": "extra_17",
+      "name": "碑林",
+      "type": "wild",
+      "pos": {
+        "x": 44,
+        "y": 58
+      },
+      "connections": [
+        "plain_deep_w",
+        "extra_24",
+        "extra_2"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 10
+    },
+    "extra_18": {
+      "id": "extra_18",
+      "name": "荒村",
+      "type": "wild",
+      "pos": {
+        "x": 56,
+        "y": 58
+      },
+      "connections": [
+        "plain_deep_e",
+        "extra_16"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 10
+    },
+    "extra_19": {
+      "id": "extra_19",
+      "name": "灵田",
+      "type": "wild",
+      "pos": {
+        "x": 50,
+        "y": 40
+      },
+      "connections": [
+        "plain_north_2",
+        "extra_11",
+        "final_1"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "forest",
+      "spawnTable": "forest_lv2",
+      "refreshMinutes": 5
+    },
+    "extra_20": {
+      "id": "extra_20",
+      "name": "药圃",
+      "type": "wild",
+      "pos": {
+        "x": 50,
+        "y": 60
+      },
+      "connections": [
+        "plain_south_2",
+        "extra_13",
+        "final_2"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "forest",
+      "spawnTable": "forest_lv2",
+      "refreshMinutes": 5
+    },
+    "extra_21": {
+      "id": "extra_21",
+      "name": "石林",
+      "type": "wild",
+      "pos": {
+        "x": 54,
+        "y": 42
+      },
+      "connections": [
+        "cross_ne_1",
+        "extra_8"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "metal",
+      "spawnTable": "metal_lv4",
+      "refreshMinutes": 10
+    },
+    "extra_22": {
+      "id": "extra_22",
+      "name": "风车谷",
+      "type": "wild",
+      "pos": {
+        "x": 46,
+        "y": 42
+      },
+      "connections": [
+        "plain_north_1",
+        "extra_15"
+      ],
+      "enterable": true,
+      "level": 2,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 5
+    },
+    "extra_23": {
+      "id": "extra_23",
+      "name": "铁矿坑",
+      "type": "wild",
+      "pos": {
+        "x": 54,
+        "y": 58
+      },
+      "connections": [
+        "plain_south_2",
+        "extra_6"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "metal",
+      "spawnTable": "metal_lv3",
+      "refreshMinutes": 10
+    },
+    "extra_24": {
+      "id": "extra_24",
+      "name": "铜矿洞",
+      "type": "wild",
+      "pos": {
+        "x": 46,
+        "y": 56
+      },
+      "connections": [
+        "plain_south_1",
+        "extra_17"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "metal",
+      "spawnTable": "metal_lv3",
+      "refreshMinutes": 10
+    },
+    "final_1": {
+      "id": "final_1",
+      "name": "灵田东",
+      "type": "wild",
+      "pos": {
+        "x": 52,
+        "y": 40
+      },
+      "connections": [
+        "extra_19"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "forest",
+      "spawnTable": "forest_lv3",
+      "refreshMinutes": 10
+    },
+    "final_2": {
+      "id": "final_2",
+      "name": "药田西",
+      "type": "wild",
+      "pos": {
+        "x": 48,
+        "y": 60
+      },
+      "connections": [
+        "extra_20"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "forest",
+      "spawnTable": "forest_lv3",
+      "refreshMinutes": 10
+    },
+    "final_3": {
+      "id": "final_3",
+      "name": "灵石矿",
+      "type": "wild",
+      "pos": {
+        "x": 50,
+        "y": 36
+      },
+      "connections": [
+        "north_cliff_2"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "metal",
+      "spawnTable": "metal_lv4",
+      "refreshMinutes": 10
+    },
+    "final_4": {
+      "id": "final_4",
+      "name": "冰晶洞口",
+      "type": "wild",
+      "pos": {
+        "x": 52,
+        "y": 24
+      },
+      "connections": [
+        "ice_cliff_path"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "ice",
+      "spawnTable": "ice_lv3",
+      "refreshMinutes": 10
+    },
+    "final_5": {
+      "id": "final_5",
+      "name": "熔岩流",
+      "type": "wild",
+      "pos": {
+        "x": 52,
+        "y": 68
+      },
+      "connections": [
+        "cross_s_1",
+        "final_18"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "desert",
+      "spawnTable": "desert_lv4",
+      "refreshMinutes": 10
+    },
+    "final_6": {
+      "id": "final_6",
+      "name": "毒泉",
+      "type": "wild",
+      "pos": {
+        "x": 62,
+        "y": 68
+      },
+      "connections": [
+        "rotten_wood"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "swamp",
+      "spawnTable": "swamp_lv4",
+      "refreshMinutes": 10
+    },
+    "final_7": {
+      "id": "final_7",
+      "name": "古战场北",
+      "type": "wild",
+      "pos": {
+        "x": 64,
+        "y": 54
+      },
+      "connections": [
+        "e_grave_1"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 10
+    },
+    "final_8": {
+      "id": "final_8",
+      "name": "古战场西",
+      "type": "wild",
+      "pos": {
+        "x": 62,
+        "y": 56
+      },
+      "connections": [
+        "e_grave_2"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "plain",
+      "spawnTable": "plain_lv1",
+      "refreshMinutes": 10
+    },
+    "final_9": {
+      "id": "final_9",
+      "name": "林中湖",
+      "type": "wild",
+      "pos": {
+        "x": 36,
+        "y": 62
+      },
+      "connections": [
+        "cross_sw_2"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "forest",
+      "spawnTable": "forest_lv3",
+      "refreshMinutes": 10
+    },
+    "final_10": {
+      "id": "final_10",
+      "name": "山间溪",
+      "type": "wild",
+      "pos": {
+        "x": 64,
+        "y": 38
+      },
+      "connections": [
+        "aoyun_outer_2"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv3",
+      "refreshMinutes": 10
+    },
+    "final_11": {
+      "id": "final_11",
+      "name": "冰下河",
+      "type": "wild",
+      "pos": {
+        "x": 50,
+        "y": 16
+      },
+      "connections": [
+        "cross_n_2"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "ice",
+      "spawnTable": "ice_lv4",
+      "refreshMinutes": 10
+    },
+    "final_12": {
+      "id": "final_12",
+      "name": "沙下洞",
+      "type": "wild",
+      "pos": {
+        "x": 48,
+        "y": 70
+      },
+      "connections": [
+        "cross_s_3"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "desert",
+      "spawnTable": "desert_lv4",
+      "refreshMinutes": 10
+    },
+    "final_13": {
+      "id": "final_13",
+      "name": "毒林深处",
+      "type": "wild",
+      "pos": {
+        "x": 66,
+        "y": 70
+      },
+      "connections": [
+        "cross_se_3"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "swamp",
+      "spawnTable": "swamp_lv4",
+      "refreshMinutes": 10
+    },
+    "final_14": {
+      "id": "final_14",
+      "name": "灵草谷",
+      "type": "wild",
+      "pos": {
+        "x": 40,
+        "y": 68
+      },
+      "connections": [
+        "south_stream"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "forest",
+      "spawnTable": "forest_lv3",
+      "refreshMinutes": 10
+    },
+    "final_15": {
+      "id": "final_15",
+      "name": "玄铁壁",
+      "type": "wild",
+      "pos": {
+        "x": 30,
+        "y": 40
+      },
+      "connections": [
+        "hidden_sword_grave"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "metal",
+      "spawnTable": "metal_lv4",
+      "refreshMinutes": 10
+    },
+    "final_16": {
+      "id": "final_16",
+      "name": "云海台",
+      "type": "wild",
+      "pos": {
+        "x": 68,
+        "y": 36
+      },
+      "connections": [
+        "hidden_cloud_palace"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "mountain",
+      "spawnTable": "mountain_lv3",
+      "refreshMinutes": 10
+    },
+    "final_17": {
+      "id": "final_17",
+      "name": "雪松林",
+      "type": "wild",
+      "pos": {
+        "x": 44,
+        "y": 18
+      },
+      "connections": [
+        "extra_9"
+      ],
+      "enterable": true,
+      "level": 3,
+      "biome": "ice",
+      "spawnTable": "ice_lv3",
+      "refreshMinutes": 10
+    },
+    "final_18": {
+      "id": "final_18",
+      "name": "熔岩池",
+      "type": "wild",
+      "pos": {
+        "x": 50,
+        "y": 70
+      },
+      "connections": [
+        "final_5"
+      ],
+      "enterable": true,
+      "level": 5,
+      "biome": "desert",
+      "spawnTable": "desert_lv5",
+      "refreshMinutes": 20
+    },
+    "final_19": {
+      "id": "final_19",
+      "name": "瘴气林",
+      "type": "wild",
+      "pos": {
+        "x": 62,
+        "y": 72
+      },
+      "connections": [
+        "wandu_temple"
+      ],
+      "enterable": true,
+      "level": 4,
+      "biome": "swamp",
+      "spawnTable": "swamp_lv4",
+      "refreshMinutes": 10
+    }
+  }
+}
